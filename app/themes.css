@@ -1,0 +1,49 @@
+@layer base {
+  :root {
+    /* Station neutral theme - greyscale, awaiting restoration */
+    --theme-bg: #0a0a0a;
+    --theme-surface: #1a1a1a;
+    --theme-accent: #666666;
+    --theme-accent-dark: #333333;
+    --theme-highlight: #999999;
+    --theme-tone: "neutral, colourless, awaiting restoration";
+    --theme-id: station;
+    --station-grayscale: 100%;
+  }
+}
+
+[data-theme="station"] {
+  --theme-bg: #0a0a0a;
+  --theme-surface: #1a1a1a;
+  --theme-accent: #666666;
+  --theme-accent-dark: #333333;
+  --theme-highlight: #999999;
+  --station-grayscale: 100%;
+}
+
+[data-theme="astronomer"] {
+  --theme-bg: #0a0a0a;
+  --theme-surface: #120f0f;
+  --theme-accent: #8b0000;
+  --theme-accent-dark: #4a0a0a;
+  --theme-highlight: #d4af37;
+  --station-grayscale: 0%;
+}
+
+[data-theme="pilot"] {
+  --theme-bg: #05001a;
+  --theme-surface: #1a0033;
+  --theme-accent: #ff6600;
+  --theme-accent-dark: #4a004a;
+  --theme-highlight: #00ff4a;
+  --station-grayscale: 0%;
+}
+
+[data-theme="artist"] {
+  --theme-bg: #fff0f5;
+  --theme-surface: #ffe6f2;
+  --theme-accent: #ffd1dc;
+  --theme-accent-dark: #e1bee7;
+  --theme-highlight: #fff9c4;
+  --station-grayscale: 0%;
+}

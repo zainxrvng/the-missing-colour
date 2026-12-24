@@ -1,0 +1,76 @@
+{
+  "memories": {
+    "boxingNight": {
+      "title": "The Shady Boxing Night",
+      "summary": "The three once went to a shady place to watch a boxing match, then ate dinner at an equally shady place, and loved every minute.",
+      "question": "Where did the boxing night end up for dinner?",
+      "options": ["Back at the same shady place", "A neon-lit diner down the street", "Someone's kitchen, reheated leftovers", "They never made it to dinner"],
+      "answer": "Back at the same shady place",
+      "belongsTo": ["astronomer", "pilot"],
+      "artistNote": "A funny memory the cousins love — the Artist can laugh along even without knowing the details."
+    },
+    "loadShedding": {
+      "title": "The Load Shedding Evenings",
+      "summary": "When the cousins lived in a small home with frequent power cuts, the lights went out three or four times a day for about two hours each time. They sat together in the dark, watching anime and spending time together.",
+      "question": "How many times a day did the lights go out?",
+      "options": ["Once", "Two or three times", "Three or four times", "All day long"],
+      "answer": "Three or four times",
+      "belongsTo": ["astronomer", "pilot", "artist"],
+      "artistNote": "Light and easy — no family history needed."
+    },
+    "allNightNights": {
+      "title": "The All-Night Food and Movie Nights",
+      "summary": "Once the cousins started earning, they ordered lots of food, everyone waited for it together, then watched movies and played online games until morning.",
+      "question": "What did they do while waiting for the food to arrive?",
+      "options": ["Played online games", "Watched a movie", "Talked and caught up", "All of the above"],
+      "answer": "All of the above",
+      "belongsTo": ["astronomer", "pilot"],
+      "artistNote": "A warm memory about ordering food and staying up together."
+    },
+    "gym": {
+      "title": "The Gym",
+      "summary": "The cousins paid for Zain's gym fees and got him into physical activity and taking care of his health.",
+      "question": "Who paid for Zain's gym fees and got him into taking care of his health?",
+      "options": ["The cousins", "Zain himself", "A personal trainer", "No one — he figured it out alone"],
+      "answer": "The cousins",
+      "belongsTo": ["astronomer", "pilot"],
+      "artistNote": "A warm memory about caring for Zain's health."
+    },
+    "artistFavouriteAnimal": {
+      "title": "The Artist's Favourite Animal",
+      "summary": "A light detail about the Artist so she can shine without needing family history.",
+      "question": "What is the Artist's favourite animal?",
+      "options": ["EDIT ME", "EDIT ME", "EDIT ME", "EDIT ME"],
+      "answer": "EDIT ME",
+      "belongsTo": ["artist"],
+      "artistNote": "EDIT ME — Zain to fill in once he learns her favourite animal."
+    },
+    "artistFavouriteMovie": {
+      "title": "The Artist's Favourite Movie",
+      "summary": "A light detail about the Artist's favourite film.",
+      "question": "What is the Artist's favourite movie?",
+      "options": ["EDIT ME", "EDIT ME", "EDIT ME", "EDIT ME"],
+      "answer": "EDIT ME",
+      "belongsTo": ["artist"],
+      "artistNote": "EDIT ME — Zain to fill in once he learns her favourite movie."
+    },
+    "geekcon": {
+      "title": "GeekCon",
+      "summary": "The Pilot took Zain to GeekCon, an anime-inspired convention. They bought a lot of things together and ate afterwards.",
+      "question": "What did we do right after the convention?",
+      "options": ["Went out to eat", "Watched a movie", "Went home early", "Started a new hobby"],
+      "answer": "Went out to eat",
+      "belongsTo": ["pilot"],
+      "artistNote": "EDIT ME — optional detail from the Pilot's chapter."
+    },
+    "pcFirstCode": {
+      "title": "The PC and the First Line of Code",
+      "summary": "The first cousin bought Zain a very expensive PC and, without meaning to, started Zain's coding journey.",
+      "question": "What phrase opens the Astronomer's keyhole in the Vault?",
+      "options": ["it started here", "the colour returns", "together", "EDIT ME"],
+      "answer": "it started here",
+      "belongsTo": ["astronomer"],
+      "artistNote": "Honours the PC memory and the start of Zain's coding path."
+    }
+  }
+}

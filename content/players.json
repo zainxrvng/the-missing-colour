@@ -1,0 +1,28 @@
+{
+  "players": [
+    {
+      "id": "astronomer",
+      "name": "Astronomer",
+      "role": "Navigator and codebreaker",
+      "badge": "telescope",
+      "theme": "astronomer",
+      "tastes": ["dark stories", "space", "Berserk", "Monster", "Pluto"]
+    },
+    {
+      "id": "pilot",
+      "name": "Pilot",
+      "role": "Systems pilot and creature-keeper",
+      "badge": "wrench-and-wings",
+      "theme": "pilot",
+      "tastes": ["Evangelion", "Pokemon", "anime", "art"]
+    },
+    {
+      "id": "artist",
+      "name": "Artist",
+      "role": "Colour-keeper",
+      "badge": "paintbrush-with-rainbow",
+      "theme": "artist",
+      "tastes": ["Hello Kitty style", "sunshine", "rainbows", "animals", "movies"]
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "chapter": {
+    "id": "chapter2",
+    "title": "The Control Room",
+    "player": "pilot",
+    "theme": "pilot",
+    "restoredColour": "Neon Orange",
+    "intro": "The Pilot briefs the crew as signal officer. Warning panels flash, creatures are in the wrong cages, and an override sequence must be rebuilt. All three of you must call out what you see."
+  },
+  "puzzles": [
+    {
+      "id": "2.1",
+      "title": "System Warnings",
+      "story": "Evangelion-style alert panels flash with codes. The Pilot holds the legend. The Astronomer matches code numbers to star positions from Chapter 1. Work out which system is failing.",
+      "turnPrompt": "The Pilot reads the alert codes from the legend. The Astronomer matches code numbers to star positions from Chapter 1. The Artist watches the flashing panels. Call out what you see.",
+      "answers": ["nav array", "navigation array", "nav"],
+      "hints": [
+        { "level": 1, "text": "The flashing panels show codes. Match each code number to a star position from Chapter 1's star map." },
+        { "level": 2, "text": "The Pilot's card holds the code legend. The Astronomer's card holds the star positions. Cross-reference them." },
+        { "level": 3, "text": "Code 7-14 matches the northern cluster star. The failing system is the Navigation Array." }
+      ],
+      "revealCards": {
+        "pilot": "Alert codes flashing: 7-14, 3-09, 11-02. Legend: 7 = Navigation, 14 = Array overload.",
+        "astronomer": "Star positions from Chapter 1: position 7-14 is the north beacon — it was blinking off-sync.",
+        "artist": "The red warning banner pulses: SYNC RATE DROPPING. Panel 3 shows 'NAV ARRAY — CHECK FOCUS'."
+      }
+    },
+    {
+      "id": "2.2",
+      "title": "The Creature Bay",
+      "story": "Six original cute creatures are in the wrong cages. Clue cards describe each by habit and colour. The Artist matches colours and shapes; the Pilot knows the cage-panel logic.",
+      "turnPrompt": "Match each creature to its correct cage. The Artist judges colour and shape; the Pilot reads the cage logic. Six creatures, six cages.",
+      "answers": ["all creatures matched", "creatures sorted", "creature bay solved"],
+      "hints": [
+        { "level": 1, "text": "Six creatures, six cages. Each clue describes one creature by habit and colour." },
+        { "level": 2, "text": "The Artist's card describes colours and shapes. The Pilot's card describes cage positions and panel logic." },
+        { "level": 3, "text": "Blue crumb-catcher → Cage 1. Pink puff-hopper → Cage 2. Green vine-clinger → Cage 3. Yellow glow-nibbler → Cage 4. Purple echo-squeaker → Cage 5. Silver moon-gazer → Cage 6." }
+      ],
+      "revealCards": {
+        "artist": "Creatures: blue crumb-catcher, pink puff-hopper, green vine-clinger, yellow glow-nibbler, purple echo-squeaker, silver moon-gazer.",
+        "pilot": "Cage panel: odd-numbered cages on the left take ground-dwellers; even on the right take climbers. Colour-coded lights above each cage.",
+        "astronomer": "The creature lights match constellations you saw in Chapter 1 — use those positions to order the cages."
+      }
+    },
+    {
+      "id": "2.3",
+      "title": "The Override Sequence",
+      "story": "Lights flash in a pattern across three panels. Each player only sees one panel. Call out what you see and rebuild the full sequence together.",
+      "turnPrompt": "Each player watches one panel. Call out your light pattern in order. Rebuild the full sequence across all three panels.",
+      "answers": ["red green blue", "red-green-blue", "rgb"],
+      "hints": [
+        { "level": 1, "text": "Three panels flash lights. Each of you sees only one panel. Share what you see, out loud." },
+        { "level": 2, "text": "The Astronomer sees panel 1, the Pilot sees panel 2, the Artist sees panel 3. Combine the three sequences." },
+        { "level": 3, "text": "Panel 1: red. Panel 2: green. Panel 3: blue. Sequence: red green blue." }
+      ],
+      "revealCards": {
+        "astronomer": "Panel 1 flashes: red, then red again, then off. You see only panel 1.",
+        "pilot": "Panel 2 flashes: green, then off. You see only panel 2.",
+        "artist": "Panel 3 flashes: blue, then blue, then off. You see only panel 3."
+      }
+    },
+    {
+      "id": "2.4",
+      "title": "The Convention Floor",
+      "story": "A map of a busy anime-style convention with stalls and crowds. Work out a shopping route from clues. Solving it earns the Pilot a collectible convention badge for the Archive.",
+      "turnPrompt": "The Pilot leads the route through the stalls. The Artist reads the visual flow between booths. The Astronomer spots the countdown clue near the exit.",
+      "answers": ["geekcon badge", "convention badge", "badge earned"],
+      "hints": [
+        { "level": 1, "text": "Follow the stalls in order: merch, prints, plushies, then the exit gate." },
+        { "level": 2, "text": "The Pilot reads the stall logic from the floor map. The Artist judges which path flows best visually." },
+        { "level": 3, "text": "Route: North hall merch → Artist alley prints → South hall plushies → Exit. The Pilot earns the GeekCon badge." }
+      ],
+      "revealCards": {
+        "pilot": "Floor map: North hall (merch), Artist alley (prints), South hall (plushies). Exit gate is past the food court.",
+        "artist": "The prints stall has a glowing sign. The plushies stall is past a fountain. Visual flow guides you clockwise.",
+        "astronomer": "A countdown timer ticks near the exit: 10... 9... 8... Finish before it hits zero."
+      }
+    },
+    {
+      "id": "2.5",
+      "title": "The News Feed",
+      "story": "A scrolling list of invented headlines about technology, culture, and the world. The Pilot reads them aloud and the group decodes which headline hides the clue.",
+      "turnPrompt": "The Pilot reads the scrolling headlines. Decode which one hides the clue — the first letters spell the answer.",
+      "answers": ["signal", "the signal", "sync signal"],
+      "hints": [
+        { "level": 1, "text": "Scrolling headlines about tech and culture. One of them hides a message." },
+        { "level": 2, "text": "Take the first letter of each headline. The Pilot reads them aloud so the group can decode." },
+        { "level": 3, "text": "Headlines start: S, I, G, N, A, L. The hidden word is SIGNAL." }
+      ],
+      "revealCards": {
+        "pilot": "Scrolling feed: 'Stars align over the station' / 'Invented headlines scroll' / 'Glowing panels hum' / 'New console beep' / 'Alert tone sounds' / 'Light flashes'.",
+        "artist": "The feed scrolls past a pastel border. Each headline is a separate card.",
+        "astronomer": "First letters: S-I-G-N-A-L. The signal is the clue."
+      }
+    },
+    {
+      "id": "2.6",
+      "title": "Chapter Lock",
+      "story": "A switch board. Flip the switches in the right order. Neon Orange floods back into the station and the Gallery unlocks.",
+      "turnPrompt": "The switch board has three switches. Each player controls one. Flip them in sequence together.",
+      "answers": ["one two three", "1-2-3", "switch one two three"],
+      "hints": [
+        { "level": 1, "text": "Three switches on a board. Each player controls one switch." },
+        { "level": 2, "text": "Flip them in order: first, second, third. Call out each flip." },
+        { "level": 3, "text": "Switch one, then two, then three. Neon Orange floods the station." }
+      ],
+      "revealCards": {
+        "astronomer": "Switch one is on the left — a heavy iron toggle.",
+        "pilot": "Switch two is in the center — a control-panel rocker.",
+        "artist": "Switch three is on the right — a soft pastel button."
+      }
+    }
+  ]
+}

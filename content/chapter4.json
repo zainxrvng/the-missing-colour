@@ -1,0 +1,97 @@
+{
+  "chapter": {
+    "id": "chapter4",
+    "title": "The Vault",
+    "player": "all",
+    "theme": "blended",
+    "restoredColour": "Silver Light",
+    "intro": "The vault door has three keyholes. Each key is a phrase you earned in your own chapter — but you must give your phrase to a different player. You carry each other. Then the Memory Room, the Three Screens, the Film Reel, and the Final Cipher."
+  },
+  "puzzles": [
+    {
+      "id": "4.1",
+      "title": "The Three Keys",
+      "story": "The vault door has three keyholes. Each key is a phrase earned in a player's own chapter. The twist: each player must give their phrase to a DIFFERENT player — the Astronomer's phrase unlocks the Pilot's keyhole, the Pilot's opens the Artist's, and the Artist's opens the Astronomer's. You carry each other.",
+      "turnPrompt": "Each player carries another's phrase to their keyhole. The Astronomer's keyhole opens with 'it started here' — shown beside a blinking cursor and the first line of code on an old computer screen.",
+      "answers": ["it started here", "the colour returns", "together"],
+      "hints": [
+        { "level": 1, "text": "Three keyholes. Each player earned a phrase in their chapter. Give your phrase to a different player." },
+        { "level": 2, "text": "The Astronomer's phrase 'it started here' opens the Pilot's keyhole. The Pilot's phrase opens the Artist's. The Artist's opens the Astronomer's." },
+        { "level": 3, "text": "Keyholes in order: Pilot's = 'it started here' (PC/first code), Artist's = 'the colour returns' (Chapter 3), Astronomer's = 'together' (Chapter 2 screens)." }
+      ],
+      "revealCards": {
+        "astronomer": "Your keyhole is on the left. It opens with the Artist's phrase. A blinking cursor and the first line of code glow beside it: 'it started here'.",
+        "pilot": "Your keyhole is in the center. It opens with the Astronomer's phrase: the PC and first line of code memory.",
+        "artist": "Your keyhole is on the right. It opens with the Pilot's phrase. You carry their words to unlock your door."
+      }
+    },
+    {
+      "id": "4.2",
+      "title": "The Memory Room",
+      "story": "Three framed pictures — one for each player. Each player answers a question about someone else in the room. Kind, funny, never embarrassing. For the Artist, light and easy questions (favourite animal, favourite movie) so she can shine without family history.",
+      "turnPrompt": "Answer a question about another player. The boxing night, load shedding, all-night nights, gym. For the Artist: favourite animal or movie.",
+      "answers": ["EDIT ME"],
+      "hints": [
+        { "level": 1, "text": "Three framed pictures. Each question is about another player — never yourself." },
+        { "level": 2, "text": "Boxing night: where did dinner end up? Load shedding: how many times a day did lights go out? Gym: who paid Zain's fees?" },
+        { "level": 3, "text": "Answers come from the real memories. The Artist's questions are her own favourite animal and movie." }
+      ],
+      "revealCards": {
+        "astronomer": "Picture 1: you and the Pilot at the shady boxing night. Question: where did dinner end up?",
+        "pilot": "Picture 2: the cousins in the dark during load shedding. Question: how many times a day did the lights go out?",
+        "artist": "Picture 3: your own frame. Question (EDIT ME): what is your favourite animal? Or your favourite movie?"
+      }
+    },
+    {
+      "id": "4.3",
+      "title": "The Three Screens",
+      "story": "Three screens of different sizes — a laptop, a small TV, a big TV — show a growing picture. Put them in order from smallest to biggest. The answer is the word 'together'.",
+      "turnPrompt": "Arrange the three screens from smallest to biggest. Laptop first, then small TV, then big TV.",
+      "answers": ["together"],
+      "hints": [
+        { "level": 1, "text": "Three screens of different sizes. Order them smallest to biggest." },
+        { "level": 2, "text": "Smallest: laptop. Middle: small TV. Biggest: big TV." },
+        { "level": 3, "text": "Order: laptop, small TV, big TV. The answer is 'together'." }
+      ],
+      "revealCards": {
+        "astronomer": "The laptop screen shows the start of a picture — small and bright.",
+        "pilot": "The small TV shows the picture growing. The big TV shows it complete.",
+        "artist": "Smallest to biggest: laptop, TV, big TV. Together they make the whole image."
+      }
+    },
+    {
+      "id": "4.4",
+      "title": "The Film Reel",
+      "story": "Three short scene cards from an invented film must be put in order on an editing timeline. The Pilot reads scene logic, the Artist judges visual flow, the Astronomer spots the countdown clue. Uses illustrated placeholder cards — no real footage needed. An optional video slot (The Editing Days) shows a placeholder until Zain adds a clip.",
+      "turnPrompt": "Order the three scene cards on the timeline. Pilot: scene logic. Artist: visual flow. Astronomer: countdown clue.",
+      "answers": ["beginning middle end", "1 2 3", "beginning, middle, end"],
+      "hints": [
+        { "level": 1, "text": "Three scene cards. Put them in story order on the editing timeline." },
+        { "level": 2, "text": "The Pilot reads the scene logic. The Artist judges the visual flow. The Astronomer spots the countdown clue." },
+        { "level": 3, "text": "Order: beginning card, middle card, end card. The countdown clue confirms the sequence." }
+      ],
+      "revealCards": {
+        "pilot": "Scene A: the hero wakes. Scene B: the hero journeys. Scene C: the hero returns. Logical order: A, B, C.",
+        "artist": "Visual flow: the colours brighten from A to C. The cards match pastel to full colour.",
+        "astronomer": "A countdown tick appears on card B — 3... 2... 1... — confirming it's the middle scene."
+      }
+    },
+    {
+      "id": "4.5",
+      "title": "The Final Cipher",
+      "story": "A long message assembled from every earlier clue like a jigsaw. Solving it reveals the name of the thief: STAR.",
+      "turnPrompt": "Assemble the jigsaw from every earlier clue. The answer names the thief.",
+      "answers": ["star"],
+      "hints": [
+        { "level": 1, "text": "Every clue from Chapters 1-4 fits together like a jigsaw." },
+        { "level": 2, "text": "The assembled message names the thief who hid the colour." },
+        { "level": 3, "text": "The thief is STAR — the station's caretaker AI." }
+      ],
+      "revealCards": {
+        "astronomer": "Clue from Chapter 1: 'Look where the colour sleeps.'",
+        "pilot": "Clue from Chapter 2: 'SIGNAL.' 'SYNC RATE 62%.'",
+        "artist": "Clue from Chapter 3: 'The colour returns together.' All point to STAR."
+      }
+    }
+  ]
+}

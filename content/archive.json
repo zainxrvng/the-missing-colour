@@ -1,0 +1,181 @@
+{
+  "archive": {
+    "title": "The Archive",
+    "intro": "Everything you solved, collected, and remembered. Unlocked after the finale."
+  },
+  "puzzleGallery": [
+    { "chapter": "Prologue", "puzzle": "The Blackout", "puzzleId": "prologue", "answer": "Three names", "note": "You woke up together in the dark." },
+    { "chapter": "Chapter 1", "puzzle": "The Broken Constellation", "puzzleId": "1.1", "answer": "fox", "note": "The missing stars formed a small animal." },
+    { "chapter": "Chapter 1", "puzzle": "The Caesar Sky", "puzzleId": "1.2", "answer": "look where the colour sleeps", "note": "Shift 7, hidden in a ribbon bow." },
+    { "chapter": "Chapter 1", "puzzle": "The Case File", "puzzleId": "1.3", "answer": "elara", "note": "The kindest-seeming crew member was the liar." },
+    { "chapter": "Chapter 1", "puzzle": "Chapter Lock", "puzzleId": "1.4", "answer": "fox look where the colour sleeps elara", "note": "Midnight Blue returned." },
+    { "chapter": "Chapter 2", "puzzle": "System Warnings", "puzzleId": "2.1", "answer": "nav array", "note": "Code 7-14 matched the north beacon." },
+    { "chapter": "Chapter 2", "puzzle": "The Creature Bay", "puzzleId": "2.2", "answer": "all creatures matched", "note": "Six creatures, six cages." },
+    { "chapter": "Chapter 2", "puzzle": "The Override Sequence", "puzzleId": "2.3", "answer": "red green blue", "note": "Three panels, three players, one sequence." },
+    { "chapter": "Chapter 2", "puzzle": "The Convention Floor", "puzzleId": "2.4", "answer": "geekcon badge", "note": "The Pilot earned a collectible badge." },
+    { "chapter": "Chapter 2", "puzzle": "The News Feed", "puzzleId": "2.5", "answer": "signal", "note": "First letters spelled SIGNAL." },
+    { "chapter": "Chapter 2", "puzzle": "Chapter Lock", "puzzleId": "2.6", "answer": "switch one two three", "note": "Neon Orange returned." },
+    { "chapter": "Chapter 3", "puzzle": "The Hidden Poster", "puzzleId": "3.1", "answer": "all posters matched", "note": "Four posters, four wrong details." },
+    { "chapter": "Chapter 3", "puzzle": "The Animal Parade", "puzzleId": "3.2", "answer": "mouse cat dog horse elephant", "note": "Smallest to largest." },
+    { "chapter": "Chapter 3", "puzzle": "The Painting With Two Faces", "puzzleId": "3.3", "answer": "colour returns together", "note": "Left and right messages combined." },
+    { "chapter": "Chapter 3", "puzzle": "Chapter Lock", "puzzleId": "3.4", "answer": "red orange yellow green blue purple", "note": "Rainbow order." },
+    { "chapter": "Chapter 4", "puzzle": "The Three Keys", "puzzleId": "4.1", "answer": "it started here", "note": "You carry each other's phrases." },
+    { "chapter": "Chapter 4", "puzzle": "The Memory Room", "puzzleId": "4.2", "answer": "EDIT ME", "note": "Real memories from the cousins." },
+    { "chapter": "Chapter 4", "puzzle": "The Three Screens", "puzzleId": "4.3", "answer": "together", "note": "Laptop, TV, big TV — smallest to biggest." },
+    { "chapter": "Chapter 4", "puzzle": "The Film Reel", "puzzleId": "4.4", "answer": "beginning middle end", "note": "The Editing Days timeline." },
+    { "chapter": "Chapter 4", "puzzle": "The Final Cipher", "puzzleId": "4.5", "answer": "star", "note": "The thief is STAR." }
+  ],
+  "bonusPuzzles": {
+    "astronomer": [
+      {
+        "id": "astro-bonus-1",
+        "title": "The Dark Case File",
+        "theme": "astronomer",
+        "story": "A new noir case. Five statements, one liar. The kindest-seeming is guilty again.",
+        "answers": ["silas", "silas voss"],
+        "hints": [
+          { "level": 1, "text": "One statement is false." },
+          { "level": 2, "text": "The liar sounds kindest." },
+          { "level": 3, "text": "Silas Voss offered to guard the vault." }
+        ]
+      },
+      {
+        "id": "astro-bonus-2",
+        "title": "The Deep Cipher",
+        "theme": "astronomer",
+        "story": "A rotating star wheel with a new shift. Decode the message.",
+        "answers": ["the stars remember", "stars remember"],
+        "hints": [
+          { "level": 1, "text": "Caesar cipher again." },
+          { "level": 2, "text": "The shift is hidden in the star count." },
+          { "level": 3, "text": "Shift 3. Message: the stars remember." }
+        ]
+      }
+    ],
+    "pilot": [
+      {
+        "id": "pilot-bonus-1",
+        "title": "Creature Logic",
+        "theme": "pilot",
+        "story": "Six new creatures in a dex. Match each to its cage by habit and colour.",
+        "answers": ["dex complete", "creatures sorted"],
+        "hints": [
+          { "level": 1, "text": "Six creatures, six cages." },
+          { "level": 2, "text": "Colour and habit match the cage lights." },
+          { "level": 3, "text": "Ground-dwellers left, climbers right." }
+        ]
+      },
+      {
+        "id": "pilot-bonus-2",
+        "title": "Countdown Cipher",
+        "theme": "pilot",
+        "story": "A Mob Psycho flavoured countdown. Original art only. Decode the flashing numbers.",
+        "answers": ["100", "power 100"],
+        "hints": [
+          { "level": 1, "text": "Countdown from 100." },
+          { "level": 2, "text": "The final number is the answer." },
+          { "level": 3, "text": "100." }
+        ]
+      },
+      {
+        "id": "pilot-bonus-3",
+        "title": "Search and Destroy Turn Order",
+        "theme": "pilot",
+        "story": "Who takes the next target? A turn-order logic puzzle from Search and Destroy nights.",
+        "answers": ["zain", "the pilot", "player b"],
+        "hints": [
+          { "level": 1, "text": "Turns alternate." },
+          { "level": 2, "text": "Who took the last target?" },
+          { "level": 3, "text": "The Pilot takes the next target." }
+        ]
+      }
+    ],
+    "artist": [
+      {
+        "id": "artist-bonus-1",
+        "title": "Animal and Colour Matching",
+        "theme": "artist",
+        "story": "Match each animal to its favourite colour. Mochi helps.",
+        "answers": ["all matched", "colours matched"],
+        "hints": [
+          { "level": 1, "text": "Match animal to colour." },
+          { "level": 2, "text": "Mochi's bow gives a clue." },
+          { "level": 3, "text": "All six animals matched to their colours." }
+        ]
+      },
+      {
+        "id": "artist-bonus-2",
+        "title": "Movie Poster Detail Hunt",
+        "theme": "artist",
+        "story": "Find the wrong detail in each invented poster.",
+        "answers": ["all found", "details found"],
+        "hints": [
+          { "level": 1, "text": "Look closely at each poster." },
+          { "level": 2, "text": "Shadows, letters, colours." },
+          { "level": 3, "text": "Four wrong details found." }
+        ]
+      },
+      {
+        "id": "artist-bonus-3",
+        "title": "Doodle Puzzle",
+        "theme": "artist",
+        "story": "Drag colours to fill the rainbow. Mochi cheers.",
+        "answers": ["rainbow complete", "colour filled"],
+        "hints": [
+          { "level": 1, "text": "Fill the rainbow in order." },
+          { "level": 2, "text": "Red, orange, yellow, green, blue, purple." },
+          { "level": 3, "text": "Rainbow complete." }
+        ]
+      }
+    ]
+  },
+  "memoryWall": [
+    {
+      "id": "boxing-night",
+      "title": "The Shady Boxing Night",
+      "caption": "A shady match, a shady dinner, loved every minute.",
+      "type": "memory"
+    },
+    {
+      "id": "load-shedding",
+      "title": "The Load Shedding Evenings",
+      "caption": "Lights out three or four times a day. Anime in the dark.",
+      "type": "memory"
+    },
+    {
+      "id": "all-night",
+      "title": "All-Night Food and Movie Nights",
+      "caption": "Waited for food together, then movies and games until morning.",
+      "type": "memory"
+    },
+    {
+      "id": "gym",
+      "title": "The Gym",
+      "caption": "The cousins paid for Zain's gym fees.",
+      "type": "memory"
+    },
+    {
+      "id": "pc-first-code",
+      "title": "The PC and the First Line of Code",
+      "caption": "An expensive PC, and the start of a coding journey.",
+      "type": "memory"
+    },
+    {
+      "id": "geekcon",
+      "title": "GeekCon",
+      "caption": "Anime merch, food afterwards. A core memory.",
+      "type": "memory"
+    },
+    {
+      "id": "editing-days",
+      "title": "The Editing Days",
+      "caption": "Coming soon — video slot reserved.",
+      "type": "video-placeholder"
+    }
+  ],
+  "settings": {
+    "sound": false,
+    "textSize": "normal",
+    "reducedMotion": false
+  }
+}

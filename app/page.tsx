@@ -33,22 +33,24 @@ export default function Home() {
         </p>
 
         <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
-          {hasSavedProgress ? (
-            <button
-              onClick={() => {}}
-              className="group relative px-8 py-4 bg-theme-accent text-white rounded-full font-semibold text-lg hover:scale-105 transition-transform duration-200 border-2 border-theme-highlight"
-              disabled
-            >
-              <span className="absolute inset-0 group-hover:opacity-0 opacity-0 transition-opacity">Continue</span>
-              <span className="relative z-10">Continue</span>
-            </button>
-          ) : (
-            <button
-              onClick={handleNewGame}
-              className="px-8 py-4 bg-theme-accent text-white rounded-full font-semibold text-lg hover:scale-105 transition-transform duration-200 border-2 border-theme-highlight"
-            >
+          <Link
+            href="/prologue"
+            onClick={handleNewGame}
+            className="group relative px-8 py-4 bg-theme-accent text-white rounded-full font-semibold text-lg hover:scale-105 transition-transform duration-200 border-2 border-theme-highlight"
+          >
+            <span className="absolute inset-0 group-hover:opacity-0 opacity-0 transition-opacity">
               New Game
-            </button>
+            </span>
+            <span className="relative z-10">New Game</span>
+          </Link>
+
+          {hasSavedProgress && (
+            <Link
+              href="/prologue"
+              className="px-8 py-4 rounded-full font-semibold text-lg border-2 border-theme-highlight text-theme-highlight hover:bg-theme-highlight hover:text-theme-bg transition-colors"
+            >
+              Continue
+            </Link>
           )}
         </div>
 

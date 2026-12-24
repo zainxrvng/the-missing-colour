@@ -1,0 +1,80 @@
+{
+  "chapter": {
+    "id": "chapter3",
+    "title": "The Gallery",
+    "player": "artist",
+    "theme": "artist",
+    "restoredColour": "Sunshine Yellow and Rainbow Pink",
+    "intro": "The Gallery bursts with art, animals, and movies. The Artist leads here — she sees what the others cannot. No family history needed; just colour, creativity, and curiosity."
+  },
+  "puzzles": [
+    {
+      "id": "3.1",
+      "title": "The Hidden Poster",
+      "story": "Four invented movie posters hang on the wall. Each has one small wrong detail — a missing shadow, a mirrored letter. The Artist spots them. The others read tagline riddles to match poster to clue.",
+      "turnPrompt": "The Artist finds the wrong detail on each poster. The others match tagline riddles to posters. Four posters, four details.",
+      "answers": ["all posters matched", "posters solved", "gallery posters"],
+      "hints": [
+        { "level": 1, "text": "Four posters. Each has one small detail that's wrong." },
+        { "level": 2, "text": "The Artist's card describes each wrong detail. The others' cards give tagline riddles that point to the right poster." },
+        { "level": 3, "text": "Poster A: missing shadow on the astronaut. Poster B: mirrored letter in the title. Poster C: wrong-coloured butterfly. Poster D: flipped clock hands." }
+      ],
+      "revealCards": {
+        "artist": "Poster 1: the astronaut's shadow points the wrong way. Poster 2: the title has a backwards 'E'. Poster 3: the butterfly's wings are mismatched colours. Poster 4: the clock shows 10:10 but the hands are flipped.",
+        "pilot": "Tagline A: 'One small step into the void.' → matches Poster 1 (space). Tagline B: 'Love at first bite.' → matches Poster 2 (romance).",
+        "astronomer": "Tagline C: 'Wings of colour across the sky.' → matches Poster 3 (butterfly). Tagline D: 'Time is running backward.' → matches Poster 4 (clock)."
+      }
+    },
+    {
+      "id": "3.2",
+      "title": "The Animal Parade",
+      "story": "A mural of animals in a line. A riddle explains the order based on size, sound, and habitat. Arrange them together. Cute animations when correct.",
+      "turnPrompt": "The riddle gives the order by size, sound, and habitat. Arrange the animals in line together.",
+      "answers": ["mouse cat dog horse elephant", "elephant horse dog cat mouse", "small to large"],
+      "hints": [
+        { "level": 1, "text": "The riddle orders animals by size, sound, and habitat." },
+        { "level": 2, "text": "Smallest to largest: mouse → cat → dog → horse → elephant." },
+        { "level": 3, "text": "Order: mouse, cat, dog, horse, elephant — small to large." }
+      ],
+      "revealCards": {
+        "artist": "Animals in the mural: elephant, cat, mouse, horse, dog. They're out of order.",
+        "pilot": "Riddle: 'The smallest whispers, the largest trumpets. Line them whisper-to-trumpet.'",
+        "astronomer": "Whisper = mouse. Trumpet = elephant. So the line goes mouse...elephant."
+      }
+    },
+    {
+      "id": "3.3",
+      "title": "The Painting With Two Faces",
+      "story": "A painting that changes when tilted (a slider on screen). Two different hidden messages appear at the two ends. The Astronomer and Pilot each read one, the Artist puts them together.",
+      "turnPrompt": "Slide the painting left and right. The Astronomer reads the left message, the Pilot reads the right. The Artist combines them.",
+      "answers": ["colour returns together", "together colour returns"],
+      "hints": [
+        { "level": 1, "text": "Slide the painting slider. Different messages appear at each end." },
+        { "level": 2, "text": "The Astronomer reads the left-end message. The Pilot reads the right-end message. Combine them." },
+        { "level": 3, "text": "Left: 'The colour sleeps.' Right: 'It returns when we act together.' Combined: colour returns together." }
+      ],
+      "revealCards": {
+        "astronomer": "Slider left reveals: 'The colour sleeps in the dark, waiting.'",
+        "pilot": "Slider right reveals: 'It returns only when we act together, all three.'",
+        "artist": "Put them together: the colour returns when you act together."
+      }
+    },
+    {
+      "id": "3.4",
+      "title": "Chapter Lock",
+      "story": "A rainbow lock. Turn the dials to match the rainbow order. The whole gallery bursts into colour with a big sparkling animation.",
+      "turnPrompt": "The rainbow lock has six dials. Set them in rainbow order: red, orange, yellow, green, blue, purple.",
+      "answers": ["red orange yellow green blue purple", "rainbow", "roygbiv"],
+      "hints": [
+        { "level": 1, "text": "Six dials, six colours. Set them in rainbow order." },
+        { "level": 2, "text": "Rainbow order: red, orange, yellow, green, blue, purple." },
+        { "level": 3, "text": "Set dials: red, orange, yellow, green, blue, purple." }
+      ],
+      "revealCards": {
+        "astronomer": "Dial 1 glows crimson when set to red.",
+        "pilot": "Dial 3 glows electric yellow when set to yellow.",
+        "artist": "When all six dials match, the gallery sparkles and bursts into colour."
+      }
+    }
+  ]
+}

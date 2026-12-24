@@ -1,0 +1,80 @@
+{
+  "chapter": {
+    "id": "chapter1",
+    "title": "The Star Chart",
+    "player": "astronomer",
+    "theme": "astronomer",
+    "restoredColour": "Midnight Blue",
+    "intro": "The station is dark. The star chart above the Star Chart room has missing stars, wrong lines, and a coded message. You will need all three of you."
+  },
+  "puzzles": [
+    {
+      "id": "1.1",
+      "title": "The Broken Constellation",
+      "story": "A star map floats in the dark. Several stars are missing. The connecting lines are drawn wrong — they do not match the sky. You must place the missing stars so the constellation is whole again.",
+      "turnPrompt": "The Astronomer sees the star pattern. The Pilot spots that the wrong lines match a control-panel layout. The Artist notices the missing stars form a drawing — a small animal. Place the stars together.",
+      "answers": ["fox", "small animal", "animal"],
+      "hints": [
+        { "level": 1, "text": "Look at where the missing stars should go — they form a picture, not just points." },
+        { "level": 2, "text": "The Artist's card reveals a small animal shape. The Pilot's card shows the lines match a control panel. Combine them." },
+        { "level": 3, "text": "The missing stars form a small fox. Place stars at the nose, ears, tail, and paws to complete it." }
+      ],
+      "revealCards": {
+        "astronomer": "You see the star positions. Three stars are missing from the northern cluster.",
+        "pilot": "The wrong connecting lines form the shape of a control-panel layout — two vertical banks with a bridge between them.",
+        "artist": "The missing stars, if connected, draw a small animal — a fox sitting with its tail curled."
+      }
+    },
+    {
+      "id": "1.2",
+      "title": "The Caesar Sky",
+      "story": "A coded message spins on a rotating star wheel. The cipher shifts each letter by a fixed number. Find the shift number, decode the message.",
+      "turnPrompt": "The Astronomer works the cipher wheel. The Artist's card reveals a small ribbon bow in the corner that holds the shift number. Decode together.",
+      "answers": ["look where the colour sleeps", "where the colour sleeps"],
+      "hints": [
+        { "level": 1, "text": "A Caesar cipher shifts each letter by the same number. The wheel shows the alphabet." },
+        { "level": 2, "text": "The shift number is hidden in a small ribbon bow in the corner. The Artist's card points it out." },
+        { "level": 3, "text": "The bow shows the number 7. Shift each letter back by 7. The message reads: Look where the colour sleeps." }
+      ],
+      "revealCards": {
+        "astronomer": "The coded message reads: VTL FYLH VTLH VTYVVO ZPYVYL.",
+        "pilot": "The star wheel rotates. Each click shifts the alphabet by one position.",
+        "artist": "A small ribbon bow is drawn in the corner of the wheel. Inside it, a tiny number: 7."
+      }
+    },
+    {
+      "id": "1.3",
+      "title": "The Case File",
+      "story": "Five station crew members gave statements about the night the colour vanished. One of them is lying. The culprit is the one who seems kindest.",
+      "turnPrompt": "Read all five statements. The kindest-sounding crew member is the one lying. Deduce who it is together.",
+      "answers": ["elara", "elara voss", "the archivist"],
+      "hints": [
+        { "level": 1, "text": "Five statements. One is false. The liar is not the obvious suspect." },
+        { "level": 2, "text": "Inspired by Monster and Pluto: the answer is the character who seems kindest, most helpful, most concerned for others." },
+        { "level": 3, "text": "Elara Voss, the archivist, offered to stay behind and watch the logs. She is the liar." }
+      ],
+      "revealCards": {
+        "astronomer": "Statement 3: 'I was mapping the southern drift the whole night.' — matches the star positions from 1.1.",
+        "pilot": "Statement 4: 'I saw no irregularities in the console logs.' — but the logs show a colour drain at 02:17.",
+        "artist": "Statement 5: 'I think you should watch something with me tonight.' — said by Elara, who seemed so kind."
+      }
+    },
+    {
+      "id": "1.4",
+      "title": "Chapter Lock",
+      "story": "Enter the combined answer from the three puzzles into the star-shaped lock. Midnight Blue returns to the station.",
+      "turnPrompt": "All three answers combine into one phrase. The Astronomer enters it.",
+      "answers": ["fox look where the colour sleeps elara", "midnight blue"],
+      "hints": [
+        { "level": 1, "text": "Combine the three answers: the animal, the decoded message, and the liar's name." },
+        { "level": 2, "text": "Answer: fox + look where the colour sleeps + elara." },
+        { "level": 3, "text": "Type: fox look where the colour sleeps elara" }
+      ],
+      "revealCards": {
+        "astronomer": "The star-shaped lock has five points. Each point glows when a correct word is entered.",
+        "pilot": "The lock accepts one combined phrase, not three separate answers.",
+        "artist": "When solved, Midnight Blue floods back into the station."
+      }
+    }
+  ]
+}

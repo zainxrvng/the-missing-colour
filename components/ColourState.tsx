@@ -1,16 +1,25 @@
 "use client";
 
+import { useEffect } from "react";
 import { useGameState } from "@/lib/gameState";
 import { useTheme } from "@/components/ThemeProvider";
 
 /**
- * ColourState drives the station's gradual colour restoration.
- * The station theme starts greyscale; as puzzles are solved, the
- * grayscale filter reduces until the station is in full colour.
+ * ColourState keeps the ThemeProvider's colour level in sync with the
+ * persisted game state. As puzzles are solved, colourLevel rises (0-100)
+ * and the station's grayscale filter fades, so the station visibly
+ * heals from grey to full colour.
+ *
+ * Renders nothing visible; use the colour level via useColourLevel() if
+ * you want to display it somewhere.
  */
 export default function ColourState() {
   const { state } = useGameState();
-  const { themeConfig, colourLevel, setColourLevel } = useTheme();
+  const { setColourLevel } = useTheme();
+
+  useEffect(() => {
+    setColourLevel(state.colourLevel);
+  }, [state.colourLevel, setColourLevel]);
 
   return null;
 }
@@ -18,9 +27,6 @@ export default function ColourState() {
 export function useColourLevel() {
   const { state, actions } = useGameState();
   const { setColourLevel } = useTheme();
-
-  // Sync colourLevel from game state into theme on mount/update
-  // (kept minimal; the ThemeProvider handles the CSS variable)
 
   const levelForChapter = (chapter: string): number => {
     const levels: Record<string, number> = {

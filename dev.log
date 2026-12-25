@@ -2,19 +2,1242 @@
 > the-missing-colour@0.1.0 dev
 > next dev
 
-⚠ Port 3000 is in use by process 7056, using available port 3001 instead.
 ▲ Next.js 16.5.3 (Turbopack)
-- Local:         http://localhost:3001
-- Network:       http://192.168.100.250:3001
-✓ Ready in 474ms
-✓ Running next.config.ts took 27ms
-⨯ Another next dev server is already running.
+- Local:         http://localhost:3000
+- Network:       http://192.168.100.250:3000
+✓ Ready in 1565ms
+✓ Running next.config.ts took 183ms
+- Cache Components enabled
+- Partial Prefetching enabled
 
-- Local:        http://localhost:3000
-- PID:          7056
-- Dir:          C:\Users\muham\OneDrive\Desktop\special\the-missing-colour
-- Log:          .next\dev\logs\next-development.log
+ GET / 200 in 313ms (next.js: 125ms, application-code: 187ms)
+ GET /prologue 200 in 100ms (next.js: 21ms, application-code: 79ms)
+ GET /chapter/chapter1 200 in 57ms (next.js: 23ms, application-code: 34ms)
+ GET / 200 in 138ms (next.js: 9ms, application-code: 129ms)
+ GET / 200 in 80ms (next.js: 11ms, application-code: 69ms)
+ GET /prologue 200 in 161ms (next.js: 12ms, application-code: 150ms)
+ GET /chapter/chapter1 200 in 146ms (next.js: 11ms, application-code: 135ms)
+ GET /chapter/chapter2 200 in 55ms (next.js: 16ms, application-code: 39ms)
+✓ Compiled in 107ms
+ GET /chapter/chapter1 200 in 117ms (next.js: 2ms, application-code: 114ms)
+ GET / 200 in 35ms (next.js: 3ms, application-code: 33ms)
+✓ Compiled in 204ms
+✓ Compiled in 95ms
+✓ Compiled in 72ms
+✓ Compiled in 114ms
+✓ Compiled in 61ms
+✓ Compiled in 80ms
+✓ Compiled in 109ms
+[browser] ./components/CaesarWheel.tsx:137:11
+Error: Unexpected token `}`. Expected jsx identifier
+  135 |             className="w-full max-w-xs px-4 py-3 rounded-xl border border-[#d4af37]/50 bg...
+  136 |             placeholder="Type the decoded message..."
+> 137 |           }
+      |           ^
+  138 |           <button
+  139 |             onClick={handleSubmit}
+  140 |             className="px-6 py-2 rounded-xl border border-[#d4af37] text-[#d4af37] font-b...
 
-You can access the existing server at http://localhost:3000,
-or run taskkill /PID 7056 /F to stop it and start a new one.
-[?25h
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/CaesarWheel.tsx [Client Component Browser]
+    ./app/chapter/chapter1/page.tsx [Client Component Browser]
+    ./app/chapter/chapter1/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/CaesarWheel.tsx [Client Component SSR]
+    ./app/chapter/chapter1/page.tsx [Client Component SSR]
+    ./app/chapter/chapter1/page.tsx [Server Component] 
+[browser] ./components/CaesarWheel.tsx:137:11
+Error: Unexpected token `}`. Expected jsx identifier
+  135 |             className="w-full max-w-xs px-4 py-3 rounded-xl border border-[#d4af37]/50 bg...
+  136 |             placeholder="Type the decoded message..."
+> 137 |           }
+      |           ^
+  138 |           <button
+  139 |             onClick={handleSubmit}
+  140 |             className="px-6 py-2 rounded-xl border border-[#d4af37] text-[#d4af37] font-b...
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/CaesarWheel.tsx [Client Component Browser]
+    ./app/chapter/chapter1/page.tsx [Client Component Browser]
+    ./app/chapter/chapter1/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/CaesarWheel.tsx [Client Component SSR]
+    ./app/chapter/chapter1/page.tsx [Client Component SSR]
+    ./app/chapter/chapter1/page.tsx [Server Component] 
+[browser] ./components/CaesarWheel.tsx:137:11
+Error: Unexpected token `}`. Expected jsx identifier
+  135 |             className="w-full max-w-xs px-4 py-3 rounded-xl border border-[#d4af37]/50 bg...
+  136 |             placeholder="Type the decoded message..."
+> 137 |           }
+      |           ^
+  138 |           <button
+  139 |             onClick={handleSubmit}
+  140 |             className="px-6 py-2 rounded-xl border border-[#d4af37] text-[#d4af37] font-b...
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/CaesarWheel.tsx [Client Component Browser]
+    ./app/chapter/chapter1/page.tsx [Client Component Browser]
+    ./app/chapter/chapter1/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/CaesarWheel.tsx [Client Component SSR]
+    ./app/chapter/chapter1/page.tsx [Client Component SSR]
+    ./app/chapter/chapter1/page.tsx [Server Component] 
+[browser] ./components/CaesarWheel.tsx:137:11
+Error: Unexpected token `}`. Expected jsx identifier
+  135 |             className="w-full max-w-xs px-4 py-3 rounded-xl border border-[#d4af37]/50 bg...
+  136 |             placeholder="Type the decoded message..."
+> 137 |           }
+      |           ^
+  138 |           <button
+  139 |             onClick={handleSubmit}
+  140 |             className="px-6 py-2 rounded-xl border border-[#d4af37] text-[#d4af37] font-b...
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/CaesarWheel.tsx [Client Component Browser]
+    ./app/chapter/chapter1/page.tsx [Client Component Browser]
+    ./app/chapter/chapter1/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/CaesarWheel.tsx [Client Component SSR]
+    ./app/chapter/chapter1/page.tsx [Client Component SSR]
+    ./app/chapter/chapter1/page.tsx [Server Component] 
+✓ Compiled in 108ms
+[browser] ./components/CaesarWheel.tsx:137:11
+Error: Unexpected token `}`. Expected jsx identifier
+  135 |             className="w-full max-w-xs px-4 py-3 rounded-xl border border-[#d4af37]/50 bg...
+  136 |             placeholder="Type the decoded message..."
+> 137 |           }
+      |           ^
+  138 |           <button
+  139 |             onClick={handleSubmit}
+  140 |             className="px-6 py-2 rounded-xl border border-[#d4af37] text-[#d4af37] font-b...
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/CaesarWheel.tsx [Client Component Browser]
+    ./app/chapter/chapter1/page.tsx [Client Component Browser]
+    ./app/chapter/chapter1/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/CaesarWheel.tsx [Client Component SSR]
+    ./app/chapter/chapter1/page.tsx [Client Component SSR]
+    ./app/chapter/chapter1/page.tsx [Server Component] 
+[browser] ./components/CaesarWheel.tsx:137:11
+Error: Unexpected token `}`. Expected jsx identifier
+  135 |             className="w-full max-w-xs px-4 py-3 rounded-xl border border-[#d4af37]/50 bg...
+  136 |             placeholder="Type the decoded message..."
+> 137 |           }
+      |           ^
+  138 |           <button
+  139 |             onClick={handleSubmit}
+  140 |             className="px-6 py-2 rounded-xl border border-[#d4af37] text-[#d4af37] font-b...
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/CaesarWheel.tsx [Client Component Browser]
+    ./app/chapter/chapter1/page.tsx [Client Component Browser]
+    ./app/chapter/chapter1/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/CaesarWheel.tsx [Client Component SSR]
+    ./app/chapter/chapter1/page.tsx [Client Component SSR]
+    ./app/chapter/chapter1/page.tsx [Server Component] 
+[browser] ./components/CaesarWheel.tsx:137:11
+Error: Unexpected token `}`. Expected jsx identifier
+  135 |             className="w-full max-w-xs px-4 py-3 rounded-xl border border-[#d4af37]/50 bg...
+  136 |             placeholder="Type the decoded message..."
+> 137 |           }
+      |           ^
+  138 |           <button
+  139 |             onClick={handleSubmit}
+  140 |             className="px-6 py-2 rounded-xl border border-[#d4af37] text-[#d4af37] font-b...
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/CaesarWheel.tsx [Client Component Browser]
+    ./app/chapter/chapter1/page.tsx [Client Component Browser]
+    ./app/chapter/chapter1/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/CaesarWheel.tsx [Client Component SSR]
+    ./app/chapter/chapter1/page.tsx [Client Component SSR]
+    ./app/chapter/chapter1/page.tsx [Server Component] 
+[browser] ./components/CaesarWheel.tsx:137:11
+Error: Unexpected token `}`. Expected jsx identifier
+  135 |             className="w-full max-w-xs px-4 py-3 rounded-xl border border-[#d4af37]/50 bg...
+  136 |             placeholder="Type the decoded message..."
+> 137 |           }
+      |           ^
+  138 |           <button
+  139 |             onClick={handleSubmit}
+  140 |             className="px-6 py-2 rounded-xl border border-[#d4af37] text-[#d4af37] font-b...
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/CaesarWheel.tsx [Client Component Browser]
+    ./app/chapter/chapter1/page.tsx [Client Component Browser]
+    ./app/chapter/chapter1/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/CaesarWheel.tsx [Client Component SSR]
+    ./app/chapter/chapter1/page.tsx [Client Component SSR]
+    ./app/chapter/chapter1/page.tsx [Server Component] 
+[browser] ./components/CaesarWheel.tsx:137:11
+Error: Unexpected token `}`. Expected jsx identifier
+  135 |             className="w-full max-w-xs px-4 py-3 rounded-xl border border-[#d4af37]/50 bg...
+  136 |             placeholder="Type the decoded message..."
+> 137 |           }
+      |           ^
+  138 |           <button
+  139 |             onClick={handleSubmit}
+  140 |             className="px-6 py-2 rounded-xl border border-[#d4af37] text-[#d4af37] font-b...
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/CaesarWheel.tsx [Client Component Browser]
+    ./app/chapter/chapter1/page.tsx [Client Component Browser]
+    ./app/chapter/chapter1/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/CaesarWheel.tsx [Client Component SSR]
+    ./app/chapter/chapter1/page.tsx [Client Component SSR]
+    ./app/chapter/chapter1/page.tsx [Server Component] 
+[browser] ./components/CaesarWheel.tsx:137:11
+Error: Unexpected token `}`. Expected jsx identifier
+  135 |             className="w-full max-w-xs px-4 py-3 rounded-xl border border-[#d4af37]/50 bg...
+  136 |             placeholder="Type the decoded message..."
+> 137 |           }
+      |           ^
+  138 |           <button
+  139 |             onClick={handleSubmit}
+  140 |             className="px-6 py-2 rounded-xl border border-[#d4af37] text-[#d4af37] font-b...
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/CaesarWheel.tsx [Client Component Browser]
+    ./app/chapter/chapter1/page.tsx [Client Component Browser]
+    ./app/chapter/chapter1/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/CaesarWheel.tsx [Client Component SSR]
+    ./app/chapter/chapter1/page.tsx [Client Component SSR]
+    ./app/chapter/chapter1/page.tsx [Server Component] 
+[browser] ./components/CaesarWheel.tsx:137:11
+Error: Unexpected token `}`. Expected jsx identifier
+  135 |             className="w-full max-w-xs px-4 py-3 rounded-xl border border-[#d4af37]/50 bg...
+  136 |             placeholder="Type the decoded message..."
+> 137 |           }
+      |           ^
+  138 |           <button
+  139 |             onClick={handleSubmit}
+  140 |             className="px-6 py-2 rounded-xl border border-[#d4af37] text-[#d4af37] font-b...
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/CaesarWheel.tsx [Client Component Browser]
+    ./app/chapter/chapter1/page.tsx [Client Component Browser]
+    ./app/chapter/chapter1/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/CaesarWheel.tsx [Client Component SSR]
+    ./app/chapter/chapter1/page.tsx [Client Component SSR]
+    ./app/chapter/chapter1/page.tsx [Server Component] 
+[browser] ./components/CaesarWheel.tsx:137:11
+Error: Unexpected token `}`. Expected jsx identifier
+  135 |             className="w-full max-w-xs px-4 py-3 rounded-xl border border-[#d4af37]/50 bg...
+  136 |             placeholder="Type the decoded message..."
+> 137 |           }
+      |           ^
+  138 |           <button
+  139 |             onClick={handleSubmit}
+  140 |             className="px-6 py-2 rounded-xl border border-[#d4af37] text-[#d4af37] font-b...
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/CaesarWheel.tsx [Client Component Browser]
+    ./app/chapter/chapter1/page.tsx [Client Component Browser]
+    ./app/chapter/chapter1/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/CaesarWheel.tsx [Client Component SSR]
+    ./app/chapter/chapter1/page.tsx [Client Component SSR]
+    ./app/chapter/chapter1/page.tsx [Server Component] 
+[browser] ./components/CaesarWheel.tsx:137:11
+Error: Unexpected token `}`. Expected jsx identifier
+  135 |             className="w-full max-w-xs px-4 py-3 rounded-xl border border-[#d4af37]/50 bg...
+  136 |             placeholder="Type the decoded message..."
+> 137 |           }
+      |           ^
+  138 |           <button
+  139 |             onClick={handleSubmit}
+  140 |             className="px-6 py-2 rounded-xl border border-[#d4af37] text-[#d4af37] font-b...
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/CaesarWheel.tsx [Client Component Browser]
+    ./app/chapter/chapter1/page.tsx [Client Component Browser]
+    ./app/chapter/chapter1/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/CaesarWheel.tsx [Client Component SSR]
+    ./app/chapter/chapter1/page.tsx [Client Component SSR]
+    ./app/chapter/chapter1/page.tsx [Server Component] 
+[browser] ./components/CaesarWheel.tsx:137:11
+Error: Unexpected token `}`. Expected jsx identifier
+  135 |             className="w-full max-w-xs px-4 py-3 rounded-xl border border-[#d4af37]/50 bg...
+  136 |             placeholder="Type the decoded message..."
+> 137 |           }
+      |           ^
+  138 |           <button
+  139 |             onClick={handleSubmit}
+  140 |             className="px-6 py-2 rounded-xl border border-[#d4af37] text-[#d4af37] font-b...
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/CaesarWheel.tsx [Client Component Browser]
+    ./app/chapter/chapter1/page.tsx [Client Component Browser]
+    ./app/chapter/chapter1/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/CaesarWheel.tsx [Client Component SSR]
+    ./app/chapter/chapter1/page.tsx [Client Component SSR]
+    ./app/chapter/chapter1/page.tsx [Server Component] 
+[browser] ./components/CaesarWheel.tsx:137:11
+Error: Unexpected token `}`. Expected jsx identifier
+  135 |             className="w-full max-w-xs px-4 py-3 rounded-xl border border-[#d4af37]/50 bg...
+  136 |             placeholder="Type the decoded message..."
+> 137 |           }
+      |           ^
+  138 |           <button
+  139 |             onClick={handleSubmit}
+  140 |             className="px-6 py-2 rounded-xl border border-[#d4af37] text-[#d4af37] font-b...
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/CaesarWheel.tsx [Client Component Browser]
+    ./app/chapter/chapter1/page.tsx [Client Component Browser]
+    ./app/chapter/chapter1/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/CaesarWheel.tsx [Client Component SSR]
+    ./app/chapter/chapter1/page.tsx [Client Component SSR]
+    ./app/chapter/chapter1/page.tsx [Server Component] 
+[browser] ./components/CaesarWheel.tsx:137:11
+Error: Unexpected token `}`. Expected jsx identifier
+  135 |             className="w-full max-w-xs px-4 py-3 rounded-xl border border-[#d4af37]/50 bg...
+  136 |             placeholder="Type the decoded message..."
+> 137 |           }
+      |           ^
+  138 |           <button
+  139 |             onClick={handleSubmit}
+  140 |             className="px-6 py-2 rounded-xl border border-[#d4af37] text-[#d4af37] font-b...
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/CaesarWheel.tsx [Client Component Browser]
+    ./app/chapter/chapter1/page.tsx [Client Component Browser]
+    ./app/chapter/chapter1/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/CaesarWheel.tsx [Client Component SSR]
+    ./app/chapter/chapter1/page.tsx [Client Component SSR]
+    ./app/chapter/chapter1/page.tsx [Server Component] 
+[browser] ./components/CaesarWheel.tsx:137:11
+Error: Unexpected token `}`. Expected jsx identifier
+  135 |             className="w-full max-w-xs px-4 py-3 rounded-xl border border-[#d4af37]/50 bg...
+  136 |             placeholder="Type the decoded message..."
+> 137 |           }
+      |           ^
+  138 |           <button
+  139 |             onClick={handleSubmit}
+  140 |             className="px-6 py-2 rounded-xl border border-[#d4af37] text-[#d4af37] font-b...
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/CaesarWheel.tsx [Client Component Browser]
+    ./app/chapter/chapter1/page.tsx [Client Component Browser]
+    ./app/chapter/chapter1/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/CaesarWheel.tsx [Client Component SSR]
+    ./app/chapter/chapter1/page.tsx [Client Component SSR]
+    ./app/chapter/chapter1/page.tsx [Server Component] 
+[browser] ./components/CaesarWheel.tsx:137:11
+Error: Unexpected token `}`. Expected jsx identifier
+  135 |             className="w-full max-w-xs px-4 py-3 rounded-xl border border-[#d4af37]/50 bg...
+  136 |             placeholder="Type the decoded message..."
+> 137 |           }
+      |           ^
+  138 |           <button
+  139 |             onClick={handleSubmit}
+  140 |             className="px-6 py-2 rounded-xl border border-[#d4af37] text-[#d4af37] font-b...
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/CaesarWheel.tsx [Client Component Browser]
+    ./app/chapter/chapter1/page.tsx [Client Component Browser]
+    ./app/chapter/chapter1/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/CaesarWheel.tsx [Client Component SSR]
+    ./app/chapter/chapter1/page.tsx [Client Component SSR]
+    ./app/chapter/chapter1/page.tsx [Server Component] 
+[browser] ./components/CaesarWheel.tsx:137:11
+Error: Unexpected token `}`. Expected jsx identifier
+  135 |             className="w-full max-w-xs px-4 py-3 rounded-xl border border-[#d4af37]/50 bg...
+  136 |             placeholder="Type the decoded message..."
+> 137 |           }
+      |           ^
+  138 |           <button
+  139 |             onClick={handleSubmit}
+  140 |             className="px-6 py-2 rounded-xl border border-[#d4af37] text-[#d4af37] font-b...
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/CaesarWheel.tsx [Client Component Browser]
+    ./app/chapter/chapter1/page.tsx [Client Component Browser]
+    ./app/chapter/chapter1/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/CaesarWheel.tsx [Client Component SSR]
+    ./app/chapter/chapter1/page.tsx [Client Component SSR]
+    ./app/chapter/chapter1/page.tsx [Server Component] 
+[browser] ./components/CaesarWheel.tsx:137:11
+Error: Unexpected token `}`. Expected jsx identifier
+  135 |             className="w-full max-w-xs px-4 py-3 rounded-xl border border-[#d4af37]/50 bg...
+  136 |             placeholder="Type the decoded message..."
+> 137 |           }
+      |           ^
+  138 |           <button
+  139 |             onClick={handleSubmit}
+  140 |             className="px-6 py-2 rounded-xl border border-[#d4af37] text-[#d4af37] font-b...
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/CaesarWheel.tsx [Client Component Browser]
+    ./app/chapter/chapter1/page.tsx [Client Component Browser]
+    ./app/chapter/chapter1/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/CaesarWheel.tsx [Client Component SSR]
+    ./app/chapter/chapter1/page.tsx [Client Component SSR]
+    ./app/chapter/chapter1/page.tsx [Server Component] 
+[browser] ./components/CaesarWheel.tsx:137:11
+Error: Unexpected token `}`. Expected jsx identifier
+  135 |             className="w-full max-w-xs px-4 py-3 rounded-xl border border-[#d4af37]/50 bg...
+  136 |             placeholder="Type the decoded message..."
+> 137 |           }
+      |           ^
+  138 |           <button
+  139 |             onClick={handleSubmit}
+  140 |             className="px-6 py-2 rounded-xl border border-[#d4af37] text-[#d4af37] font-b...
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/CaesarWheel.tsx [Client Component Browser]
+    ./app/chapter/chapter1/page.tsx [Client Component Browser]
+    ./app/chapter/chapter1/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/CaesarWheel.tsx [Client Component SSR]
+    ./app/chapter/chapter1/page.tsx [Client Component SSR]
+    ./app/chapter/chapter1/page.tsx [Server Component] 
+[browser] ./components/CaesarWheel.tsx:137:11
+Error: Unexpected token `}`. Expected jsx identifier
+  135 |             className="w-full max-w-xs px-4 py-3 rounded-xl border border-[#d4af37]/50 bg...
+  136 |             placeholder="Type the decoded message..."
+> 137 |           }
+      |           ^
+  138 |           <button
+  139 |             onClick={handleSubmit}
+  140 |             className="px-6 py-2 rounded-xl border border-[#d4af37] text-[#d4af37] font-b...
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/CaesarWheel.tsx [Client Component Browser]
+    ./app/chapter/chapter1/page.tsx [Client Component Browser]
+    ./app/chapter/chapter1/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/CaesarWheel.tsx [Client Component SSR]
+    ./app/chapter/chapter1/page.tsx [Client Component SSR]
+    ./app/chapter/chapter1/page.tsx [Server Component] 
+[browser] ./components/CaesarWheel.tsx:137:11
+Error: Unexpected token `}`. Expected jsx identifier
+  135 |             className="w-full max-w-xs px-4 py-3 rounded-xl border border-[#d4af37]/50 bg...
+  136 |             placeholder="Type the decoded message..."
+> 137 |           }
+      |           ^
+  138 |           <button
+  139 |             onClick={handleSubmit}
+  140 |             className="px-6 py-2 rounded-xl border border-[#d4af37] text-[#d4af37] font-b...
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/CaesarWheel.tsx [Client Component Browser]
+    ./app/chapter/chapter1/page.tsx [Client Component Browser]
+    ./app/chapter/chapter1/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/CaesarWheel.tsx [Client Component SSR]
+    ./app/chapter/chapter1/page.tsx [Client Component SSR]
+    ./app/chapter/chapter1/page.tsx [Server Component] 
+[browser] ./components/CaesarWheel.tsx:137:11
+Error: Unexpected token `}`. Expected jsx identifier
+  135 |             className="w-full max-w-xs px-4 py-3 rounded-xl border border-[#d4af37]/50 bg...
+  136 |             placeholder="Type the decoded message..."
+> 137 |           }
+      |           ^
+  138 |           <button
+  139 |             onClick={handleSubmit}
+  140 |             className="px-6 py-2 rounded-xl border border-[#d4af37] text-[#d4af37] font-b...
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/CaesarWheel.tsx [Client Component Browser]
+    ./app/chapter/chapter1/page.tsx [Client Component Browser]
+    ./app/chapter/chapter1/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/CaesarWheel.tsx [Client Component SSR]
+    ./app/chapter/chapter1/page.tsx [Client Component SSR]
+    ./app/chapter/chapter1/page.tsx [Server Component] 
+✓ Compiled in 85ms
+ GET / 200 in 27ms (next.js: 3ms, application-code: 24ms)
+ GET /chapter/chapter2 200 in 27ms (next.js: 4ms, application-code: 23ms)
+✓ Compiled in 84ms
+ GET / 200 in 46ms (next.js: 3ms, application-code: 43ms)
+ GET / 200 in 53ms (next.js: 5ms, application-code: 47ms)
+ GET /prologue 200 in 45ms (next.js: 6ms, application-code: 39ms)
+ GET /chapter/chapter1 200 in 46ms (next.js: 5ms, application-code: 41ms)
+✓ Compiled in 106ms
+ GET / 200 in 33ms (next.js: 4ms, application-code: 29ms)
+ GET / 200 in 57ms (next.js: 2ms, application-code: 55ms)
+ GET /prologue 200 in 25ms (next.js: 2ms, application-code: 22ms)
+ GET /chapter/chapter1 200 in 38ms (next.js: 2ms, application-code: 36ms)
+[browser] Cannot update a component (`GameStateProvider`) while rendering a different component (`StarMap`). To locate the bad setState() call inside `StarMap`, follow the stack trace as described in https://react.dev/link/setstate-in-render 
+    at Object.solvePuzzle (lib/gameState.tsx:53:5)
+    at <unknown> (components/StarMap.tsx:74:17)
+    at StarMap (components/StarMap.tsx:41:49)
+  51 |
+  52 |   const solvePuzzle = (puzzleId: string) => {
+> 53 |     setState((prev) => ({
+     |     ^
+  54 |       ...prev,
+  55 |       solvedPuzzles: { ...prev.solvedPuzzles, [puzzleId]: true },
+  56 |       colourLevel: Math.min(100, prev.colourLevel + 12), (lib/gameState.tsx:53:5)
+✓ Compiled in 78ms
+✓ Compiled in 171ms
+✓ Compiled in 194ms
+✓ Compiled in 244ms
+ GET /chapter/chapter2 200 in 163ms (next.js: 5ms, application-code: 158ms)
+✓ Compiled in 190ms
+✓ Compiled in 194ms
+✓ Compiled in 197ms
+✓ Compiled in 107ms
+ GET /prologue 200 in 25ms (next.js: 3ms, application-code: 23ms)
+✓ Compiled in 83ms
+ GET /chapter/chapter1 200 in 26ms (next.js: 2ms, application-code: 24ms)
+✓ Compiled in 93ms
+✓ Compiled in 124ms
+✓ Compiled in 210ms
+✓ Compiled in 224ms
+✓ Compiled in 294ms
+✓ Compiled in 299ms
+[browser] ./components/ConventionFloor.tsx:99:33
+Error: Unexpected token `[`. Expected jsx identifier
+   97 |               </div>
+   98 |               <span className="absolute -top-6 left-1/2 -translate-x-1/2 text-[9px] font-...
+>  99 |                 visited ? "text-[#666]" : "text-theme-highlight/80"
+      |                                 ^
+  100 |               }">
+  101 |                 {stall.name}
+  102 |               </span>
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/ConventionFloor.tsx [Client Component Browser]
+    ./app/chapter/chapter2/page.tsx [Client Component Browser]
+    ./app/chapter/chapter2/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/ConventionFloor.tsx [Client Component SSR]
+    ./app/chapter/chapter2/page.tsx [Client Component SSR]
+    ./app/chapter/chapter2/page.tsx [Server Component] 
+[browser] ./components/ConventionFloor.tsx:99:33
+Error: Unexpected token `[`. Expected jsx identifier
+   97 |               </div>
+   98 |               <span className="absolute -top-6 left-1/2 -translate-x-1/2 text-[9px] font-...
+>  99 |                 visited ? "text-[#666]" : "text-theme-highlight/80"
+      |                                 ^
+  100 |               }">
+  101 |                 {stall.name}
+  102 |               </span>
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/ConventionFloor.tsx [Client Component Browser]
+    ./app/chapter/chapter2/page.tsx [Client Component Browser]
+    ./app/chapter/chapter2/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/ConventionFloor.tsx [Client Component SSR]
+    ./app/chapter/chapter2/page.tsx [Client Component SSR]
+    ./app/chapter/chapter2/page.tsx [Server Component] 
+[browser] ./components/ConventionFloor.tsx:99:33
+Error: Unexpected token `[`. Expected jsx identifier
+   97 |               </div>
+   98 |               <span className="absolute -top-6 left-1/2 -translate-x-1/2 text-[9px] font-...
+>  99 |                 visited ? "text-[#666]" : "text-theme-highlight/80"
+      |                                 ^
+  100 |               }">
+  101 |                 {stall.name}
+  102 |               </span>
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/ConventionFloor.tsx [Client Component Browser]
+    ./app/chapter/chapter2/page.tsx [Client Component Browser]
+    ./app/chapter/chapter2/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/ConventionFloor.tsx [Client Component SSR]
+    ./app/chapter/chapter2/page.tsx [Client Component SSR]
+    ./app/chapter/chapter2/page.tsx [Server Component] 
+[browser] ./components/ConventionFloor.tsx:99:33
+Error: Unexpected token `[`. Expected jsx identifier
+   97 |               </div>
+   98 |               <span className="absolute -top-6 left-1/2 -translate-x-1/2 text-[9px] font-...
+>  99 |                 visited ? "text-[#666]" : "text-theme-highlight/80"
+      |                                 ^
+  100 |               }">
+  101 |                 {stall.name}
+  102 |               </span>
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/ConventionFloor.tsx [Client Component Browser]
+    ./app/chapter/chapter2/page.tsx [Client Component Browser]
+    ./app/chapter/chapter2/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/ConventionFloor.tsx [Client Component SSR]
+    ./app/chapter/chapter2/page.tsx [Client Component SSR]
+    ./app/chapter/chapter2/page.tsx [Server Component] 
+[browser] ./components/ConventionFloor.tsx:99:33
+Error: Unexpected token `[`. Expected jsx identifier
+   97 |               </div>
+   98 |               <span className="absolute -top-6 left-1/2 -translate-x-1/2 text-[9px] font-...
+>  99 |                 visited ? "text-[#666]" : "text-theme-highlight/80"
+      |                                 ^
+  100 |               }">
+  101 |                 {stall.name}
+  102 |               </span>
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/ConventionFloor.tsx [Client Component Browser]
+    ./app/chapter/chapter2/page.tsx [Client Component Browser]
+    ./app/chapter/chapter2/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/ConventionFloor.tsx [Client Component SSR]
+    ./app/chapter/chapter2/page.tsx [Client Component SSR]
+    ./app/chapter/chapter2/page.tsx [Server Component] 
+[browser] ./components/ConventionFloor.tsx:99:33
+Error: Unexpected token `[`. Expected jsx identifier
+   97 |               </div>
+   98 |               <span className="absolute -top-6 left-1/2 -translate-x-1/2 text-[9px] font-...
+>  99 |                 visited ? "text-[#666]" : "text-theme-highlight/80"
+      |                                 ^
+  100 |               }">
+  101 |                 {stall.name}
+  102 |               </span>
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/ConventionFloor.tsx [Client Component Browser]
+    ./app/chapter/chapter2/page.tsx [Client Component Browser]
+    ./app/chapter/chapter2/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/ConventionFloor.tsx [Client Component SSR]
+    ./app/chapter/chapter2/page.tsx [Client Component SSR]
+    ./app/chapter/chapter2/page.tsx [Server Component] 
+[browser] ./components/ConventionFloor.tsx:99:33
+Error: Unexpected token `[`. Expected jsx identifier
+   97 |               </div>
+   98 |               <span className="absolute -top-6 left-1/2 -translate-x-1/2 text-[9px] font-...
+>  99 |                 visited ? "text-[#666]" : "text-theme-highlight/80"
+      |                                 ^
+  100 |               }">
+  101 |                 {stall.name}
+  102 |               </span>
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/ConventionFloor.tsx [Client Component Browser]
+    ./app/chapter/chapter2/page.tsx [Client Component Browser]
+    ./app/chapter/chapter2/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/ConventionFloor.tsx [Client Component SSR]
+    ./app/chapter/chapter2/page.tsx [Client Component SSR]
+    ./app/chapter/chapter2/page.tsx [Server Component] 
+[browser] ./components/ConventionFloor.tsx:99:33
+Error: Unexpected token `[`. Expected jsx identifier
+   97 |               </div>
+   98 |               <span className="absolute -top-6 left-1/2 -translate-x-1/2 text-[9px] font-...
+>  99 |                 visited ? "text-[#666]" : "text-theme-highlight/80"
+      |                                 ^
+  100 |               }">
+  101 |                 {stall.name}
+  102 |               </span>
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/ConventionFloor.tsx [Client Component Browser]
+    ./app/chapter/chapter2/page.tsx [Client Component Browser]
+    ./app/chapter/chapter2/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/ConventionFloor.tsx [Client Component SSR]
+    ./app/chapter/chapter2/page.tsx [Client Component SSR]
+    ./app/chapter/chapter2/page.tsx [Server Component] 
+[browser] ./components/ConventionFloor.tsx:99:33
+Error: Unexpected token `[`. Expected jsx identifier
+   97 |               </div>
+   98 |               <span className="absolute -top-6 left-1/2 -translate-x-1/2 text-[9px] font-...
+>  99 |                 visited ? "text-[#666]" : "text-theme-highlight/80"
+      |                                 ^
+  100 |               }">
+  101 |                 {stall.name}
+  102 |               </span>
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/ConventionFloor.tsx [Client Component Browser]
+    ./app/chapter/chapter2/page.tsx [Client Component Browser]
+    ./app/chapter/chapter2/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/ConventionFloor.tsx [Client Component SSR]
+    ./app/chapter/chapter2/page.tsx [Client Component SSR]
+    ./app/chapter/chapter2/page.tsx [Server Component] 
+[browser] ./components/ConventionFloor.tsx:99:33
+Error: Unexpected token `[`. Expected jsx identifier
+   97 |               </div>
+   98 |               <span className="absolute -top-6 left-1/2 -translate-x-1/2 text-[9px] font-...
+>  99 |                 visited ? "text-[#666]" : "text-theme-highlight/80"
+      |                                 ^
+  100 |               }">
+  101 |                 {stall.name}
+  102 |               </span>
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./components/ConventionFloor.tsx [Client Component Browser]
+    ./app/chapter/chapter2/page.tsx [Client Component Browser]
+    ./app/chapter/chapter2/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./components/ConventionFloor.tsx [Client Component SSR]
+    ./app/chapter/chapter2/page.tsx [Client Component SSR]
+    ./app/chapter/chapter2/page.tsx [Server Component] 
+✓ Compiled in 188ms
+ GET /chapter/chapter1 200 in 142ms (next.js: 21ms, application-code: 121ms)
+✓ Compiled in 167ms
+✓ Compiled in 143ms
+✓ Compiled in 90ms
+✓ Compiled in 137ms
+✓ Compiled in 139ms
+✓ Compiled in 147ms
+✓ Compiled in 127ms
+ GET / 200 in 113ms (next.js: 6ms, application-code: 107ms)
+ GET / 200 in 141ms (next.js: 8ms, application-code: 133ms)
+ GET /prologue 200 in 167ms (next.js: 11ms, application-code: 155ms)
+ GET /chapter/chapter1 200 in 26ms (next.js: 3ms, application-code: 23ms)
+ GET /chapter/chapter2 200 in 44ms (next.js: 4ms, application-code: 40ms)
+✓ Compiled in 469ms
+✓ Compiled in 71ms
+[browser] Cannot update a component (`GameStateProvider`) while rendering a different component (`SwitchBoard`). To locate the bad setState() call inside `SwitchBoard`, follow the stack trace as described in https://react.dev/link/setstate-in-render 
+    at Object.solvePuzzle (lib/gameState.tsx:53:5)
+    at <unknown> (components/SwitchBoard.tsx:36:30)
+    at SwitchBoard (components/SwitchBoard.tsx:17:42)
+  51 |
+  52 |   const solvePuzzle = (puzzleId: string) => {
+> 53 |     setState((prev) => ({
+     |     ^
+  54 |       ...prev,
+  55 |       solvedPuzzles: { ...prev.solvedPuzzles, [puzzleId]: true },
+  56 |       colourLevel: Math.min(100, prev.colourLevel + 12), (lib/gameState.tsx:53:5)
+ GET /chapter/chapter1 200 in 83ms (next.js: 6ms, application-code: 77ms)
+[browser] A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <div className="relative g..." style={{opacity:0.001, ...}} ref={function useMotionRef.useCallback}>
+      <PuzzleShell puzzleId="1.2" title="The Caesar..." story="A coded me..." answers={[...]} hints={[...]} ...>
+        <div className="flex flex-...">
+          <h2>
+          <p>
+          <div>
+          <AnimatePresence>
+          <div className="mt-4 min-w...">
+            <TurnPrompt>
+            <div className="mt-6">
+              <CaesarWheel onSolve={function onSolve} puzzleId="1.2">
+                <div className="relative w...">
+                  <div>
+                  <motion.div className="relative w..." style={{...}}>
+                    <div className="relative w..." style={{...}} ref={function useMotionRef.useCallback}>
+                      <div className="w-48 h-48 ...">
+                        <div className="absolute i...">
+                          <div>
+                          <div>
+                          <div>
+                          <div>
+                          <div>
+                          <div>
+                          <div>
+                          <div>
+                          <div>
+                          <div>
+                          <div>
+                          <div>
+                          <div>
+                          <div>
+                          <div>
+                          <div>
+                          <div>
+                          <div>
+                          <div>
+                          <div>
+                          <div>
+                          <div>
+                          <div>
+                          <div>
+                          <div
+                            className="absolute text-[#d4af37] font-mono font-bold text-sm"
+                            style={{
++                             left: "calc(50% + 31.795155853992295px)"
+-                             left: "calc(50% + 31.7952px)"
++                             top: "calc(50% + -50.88288576938556px)"
+-                             top: "calc(50% - 50.8829px)"
++                             transform: "translate(-50%, -50%)"
+-                             transform: "translate(-50%, -50%)"
++                             opacity: 1
+-                             opacity: "1"
+                            }}
+                          >
++                           V
+                          ...
+                        ...
+                      ...
+                  ...
+ 
+✓ Compiled in 76ms
+✓ Compiled in 231ms
+✓ Compiled in 236ms
+✓ Compiled in 228ms
+✓ Compiled in 271ms
+✓ Compiled in 298ms
+ GET / 200 in 38ms (next.js: 4ms, application-code: 34ms)
+ GET /prologue 200 in 30ms (next.js: 4ms, application-code: 26ms)
+✓ Compiled in 107ms
+ GET / 200 in 30ms (next.js: 3ms, application-code: 28ms)
+ GET / 200 in 37ms (next.js: 3ms, application-code: 35ms)
+ GET /prologue 200 in 26ms (next.js: 3ms, application-code: 23ms)
+ GET /prologue 200 in 38ms (next.js: 4ms, application-code: 35ms)
+ GET / 200 in 32ms (next.js: 3ms, application-code: 29ms)
+ GET /prologue 200 in 39ms (next.js: 6ms, application-code: 33ms)
+ GET /chapter/chapter1 200 in 74ms (next.js: 7ms, application-code: 66ms)
+[browser] A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <div className="relative g..." style={{opacity:0.001, ...}} ref={function useMotionRef.useCallback}>
+      <PuzzleShell puzzleId="1.2" title="The Caesar..." story="A coded me..." answers={[...]} hints={[...]} ...>
+        <div className="flex flex-...">
+          <h2>
+          <p>
+          <div>
+          <AnimatePresence>
+          <div className="mt-4 min-w...">
+            <TurnPrompt>
+            <div className="mt-6 overf...">
+              <CaesarWheel onSolve={function onSolve} puzzleId="1.2">
+                <div className="relative w...">
+                  <div>
+                  <motion.div className="relative w..." style={{...}}>
+                    <div className="relative w..." style={{...}} ref={function useMotionRef.useCallback}>
+                      <div className="w-48 h-48 ...">
+                        <div className="absolute i...">
+                          <div>
+                          <div>
+                          <div>
+                          <div>
+                          <div>
+                          <div>
+                          <div>
+                          <div>
+                          <div>
+                          <div>
+                          <div>
+                          <div>
+                          <div>
+                          <div>
+                          <div>
+                          <div>
+                          <div>
+                          <div>
+                          <div>
+                          <div>
+                          <div>
+                          <div>
+                          <div>
+                          <div>
+                          <div
+                            className="absolute text-[#d4af37] font-mono font-bold text-sm"
+                            style={{
++                             left: "calc(50% + 31.795155853992295px)"
+-                             left: "calc(50% + 31.7952px)"
++                             top: "calc(50% + -50.88288576938556px)"
+-                             top: "calc(50% - 50.8829px)"
++                             transform: "translate(-50%, -50%)"
+-                             transform: "translate(-50%, -50%)"
++                             opacity: 1
+-                             opacity: "1"
+                            }}
+                          >
++                           V
+                          ...
+                        ...
+                      ...
+                  ...
+ 
+ GET / 200 in 127ms (next.js: 8ms, application-code: 119ms)
+[browser] A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+https://react.dev/link/hydration-mismatch
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/" notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="layout.tsx">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <RootLayout>
+                        <html lang="en" className="geist_a715...">
+                          <body
+                            className="min-h-full flex flex-col theme-bg text-foreground"
+-                           __processed_f9dc1414-02be-4d72-be5b-30fcde994c05__="true"
+                          >
+                  ...
+ 
+ GET /prologue 200 in 55ms (next.js: 7ms, application-code: 48ms)
+✓ Compiled in 112ms
+✓ Compiled in 59ms
+ GET /prologue 200 in 43ms (next.js: 10ms, application-code: 33ms)
+ GET / 200 in 28ms (next.js: 1.9ms, application-code: 26ms)
+ GET / 200 in 82ms (next.js: 5ms, application-code: 77ms)
+ GET /prologue 200 in 48ms (next.js: 4ms, application-code: 44ms)
+✓ Compiled in 114ms
+✓ Compiled in 105ms
+✓ Compiled in 112ms
+ GET / 200 in 70ms (next.js: 2ms, application-code: 68ms)
+ GET /prologue 200 in 59ms (next.js: 11ms, application-code: 48ms)
+ GET /chapter/chapter1 200 in 64ms (next.js: 9ms, application-code: 55ms)
+[browser] ./app/prologue/page.tsx:51:9
+Error: Expected corresponding JSX closing tag for <motion.div>
+  49 |       >
+  50 |         <span className="text-3xl font-bold text-white">★</span>
+> 51 |       </div>
+     |         ^^^
+  52 |
+  53 |       {/* Sparkle particles around the star */}
+  54 |       {[0, 45, 90, 135, 180, 225, 270, 315].map((angle) => (
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./app/prologue/page.tsx [Client Component Browser]
+    ./app/prologue/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/prologue/page.tsx [Client Component SSR]
+    ./app/prologue/page.tsx [Server Component] 
+[browser] ./app/prologue/page.tsx:51:9
+Error: Expected corresponding JSX closing tag for <motion.div>
+  49 |       >
+  50 |         <span className="text-3xl font-bold text-white">★</span>
+> 51 |       </div>
+     |         ^^^
+  52 |
+  53 |       {/* Sparkle particles around the star */}
+  54 |       {[0, 45, 90, 135, 180, 225, 270, 315].map((angle) => (
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./app/prologue/page.tsx [Client Component Browser]
+    ./app/prologue/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/prologue/page.tsx [Client Component SSR]
+    ./app/prologue/page.tsx [Server Component] 
+[browser] ./app/prologue/page.tsx:51:9
+Error: Expected corresponding JSX closing tag for <motion.div>
+  49 |       >
+  50 |         <span className="text-3xl font-bold text-white">★</span>
+> 51 |       </div>
+     |         ^^^
+  52 |
+  53 |       {/* Sparkle particles around the star */}
+  54 |       {[0, 45, 90, 135, 180, 225, 270, 315].map((angle) => (
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./app/prologue/page.tsx [Client Component Browser]
+    ./app/prologue/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/prologue/page.tsx [Client Component SSR]
+    ./app/prologue/page.tsx [Server Component] 
+[browser] ./app/prologue/page.tsx:51:9
+Error: Expected corresponding JSX closing tag for <motion.div>
+  49 |       >
+  50 |         <span className="text-3xl font-bold text-white">★</span>
+> 51 |       </div>
+     |         ^^^
+  52 |
+  53 |       {/* Sparkle particles around the star */}
+  54 |       {[0, 45, 90, 135, 180, 225, 270, 315].map((angle) => (
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./app/prologue/page.tsx [Client Component Browser]
+    ./app/prologue/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/prologue/page.tsx [Client Component SSR]
+    ./app/prologue/page.tsx [Server Component] 
+[browser] ./app/prologue/page.tsx:51:9
+Error: Expected corresponding JSX closing tag for <motion.div>
+  49 |       >
+  50 |         <span className="text-3xl font-bold text-white">★</span>
+> 51 |       </div>
+     |         ^^^
+  52 |
+  53 |       {/* Sparkle particles around the star */}
+  54 |       {[0, 45, 90, 135, 180, 225, 270, 315].map((angle) => (
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./app/prologue/page.tsx [Client Component Browser]
+    ./app/prologue/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/prologue/page.tsx [Client Component SSR]
+    ./app/prologue/page.tsx [Server Component] 
+[browser] ./app/prologue/page.tsx:51:9
+Error: Expected corresponding JSX closing tag for <motion.div>
+  49 |       >
+  50 |         <span className="text-3xl font-bold text-white">★</span>
+> 51 |       </div>
+     |         ^^^
+  52 |
+  53 |       {/* Sparkle particles around the star */}
+  54 |       {[0, 45, 90, 135, 180, 225, 270, 315].map((angle) => (
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./app/prologue/page.tsx [Client Component Browser]
+    ./app/prologue/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/prologue/page.tsx [Client Component SSR]
+    ./app/prologue/page.tsx [Server Component] 
+[browser] ./app/prologue/page.tsx:51:9
+Error: Expected corresponding JSX closing tag for <motion.div>
+  49 |       >
+  50 |         <span className="text-3xl font-bold text-white">★</span>
+> 51 |       </div>
+     |         ^^^
+  52 |
+  53 |       {/* Sparkle particles around the star */}
+  54 |       {[0, 45, 90, 135, 180, 225, 270, 315].map((angle) => (
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./app/prologue/page.tsx [Client Component Browser]
+    ./app/prologue/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/prologue/page.tsx [Client Component SSR]
+    ./app/prologue/page.tsx [Server Component] 
+[browser] ./app/prologue/page.tsx:51:9
+Error: Expected corresponding JSX closing tag for <motion.div>
+  49 |       >
+  50 |         <span className="text-3xl font-bold text-white">★</span>
+> 51 |       </div>
+     |         ^^^
+  52 |
+  53 |       {/* Sparkle particles around the star */}
+  54 |       {[0, 45, 90, 135, 180, 225, 270, 315].map((angle) => (
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./app/prologue/page.tsx [Client Component Browser]
+    ./app/prologue/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/prologue/page.tsx [Client Component SSR]
+    ./app/prologue/page.tsx [Server Component] 
+[browser] ./app/prologue/page.tsx:51:9
+Error: Expected corresponding JSX closing tag for <motion.div>
+  49 |       >
+  50 |         <span className="text-3xl font-bold text-white">★</span>
+> 51 |       </div>
+     |         ^^^
+  52 |
+  53 |       {/* Sparkle particles around the star */}
+  54 |       {[0, 45, 90, 135, 180, 225, 270, 315].map((angle) => (
+
+Parsing ecmascript source code failed
+
+Import traces:
+  Client Component Browser:
+    ./app/prologue/page.tsx [Client Component Browser]
+    ./app/prologue/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./app/prologue/page.tsx [Client Component SSR]
+    ./app/prologue/page.tsx [Server Component] 
+ GET /chapter/chapter1 200 in 31ms (next.js: 3ms, application-code: 27ms)
+ GET /chapter/chapter1 200 in 79ms (next.js: 4ms, application-code: 75ms)
+✓ Compiled in 116ms

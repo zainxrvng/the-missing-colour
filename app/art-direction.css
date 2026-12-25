@@ -440,7 +440,54 @@
 
 [data-theme="artist"] {
   background-color: var(--theme-bg);
-  color: #5a3a5a;
+  color: #4a2e4a;
+}
+
+/* Ensure high contrast text on artist theme */
+[data-theme="artist"] .text-theme-highlight,
+[data-theme="artist"] .artist-body,
+[data-theme="artist"] p,
+[data-theme="artist"] span,
+[data-theme="artist"] div,
+[data-theme="artist"] h1,
+[data-theme="artist"] h2,
+[data-theme="artist"] h3,
+[data-theme="artist"] h4,
+[data-theme="artist"] label,
+[data-theme="artist"] input::placeholder {
+  color: #4a2e4a !important;
+}
+
+/* Override Tailwind opacity classes on artist theme for readability */
+[data-theme="artist"] .text-theme-highlight\/80,
+[data-theme="artist"] .text-theme-highlight\/90,
+[data-theme="artist"] .text-theme-highlight\/70,
+[data-theme="artist"] .text-theme-highlight\/60 {
+  color: #4a2e4a !important;
+  opacity: 1 !important;
+}
+
+/* Artist input fields - dark text on light bg */
+[data-theme="artist"] input {
+  color: #4a2e4a !important;
+  background: #fff !important;
+  border-color: #ffd1dc !important;
+}
+
+/* Artist buttons - ensure text contrast */
+[data-theme="artist"] .artist-button {
+  color: #4a2e4a !important;
+}
+
+/* Artist reveal cards - solid background for readability */
+[data-theme="artist"] .group-reveal {
+  background: #fff8fb !important;
+  border: 2px solid #ffd1dc !important;
+}
+
+[data-theme="artist"] .group-reveal.bg-theme-accent\/10 {
+  background: #fff0f5 !important;
+  border-color: #ffd1dc !important;
 }
 
 /* Mochi companion — original round-faced cloud-bunny with star bow */

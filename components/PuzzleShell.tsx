@@ -5,26 +5,6 @@ import { motion, AnimatePresence } from "framer-motion";
 import { useGameState } from "@/lib/gameState";
 import { useTheme } from "@/components/ThemeProvider";
 
-/**
- * PuzzleShell: the shared container for every puzzle.
- *
- * Provides:
- * - title + story text
- * - puzzle area (children)
- * - hint button with 3 gentle levels (nudge -> who should speak up -> nearly the answer)
- * - answer input with case-insensitive, trimmed checking + alternative spellings
- * - gentle in-character feedback on wrong answers (never punishing)
- * - celebrate every solve with a short animation in the active theme
- *
- * Props:
- * - puzzleId: unique id used for save state
- * - title: puzzle title
- * - story: story text shown above the puzzle
- * - answers: accepted answers (string or array; checked case-insensitively, trimmed)
- * - hints: 3 hint levels [{level:1,text}, {level:2,text}, {level:3,text}]
- * - onSolve: optional callback when solved
- * - children: the puzzle interactive area
- */
 export interface PuzzleShellProps {
   puzzleId: string;
   title: string;
@@ -82,47 +62,45 @@ export function PuzzleShell({
   };
 
   const hintText = hints.find((h) => h.level === hintLevel);
-
   const themeAccent =
     theme === "astronomer" ? "#d4af37" : theme === "pilot" ? "#ff6600" : "#ffd1dc";
 
   if (isSolved) {
     return (
-      <div className="flex flex-col gap-4 py-6">
+      <div className="flex flex-col gap-4 py-6 overflow-x-auto">
         <motion.div
           initial={{ scale: 0.8, opacity: 0 }}
           animate={{ scale: 1, opacity: 1 }}
-          className="flex items-center gap-3 px-4 py-3 rounded-xl border border-theme-accent/30 bg-theme-surface/50"
+          className="flex items-center gap-3 px-4 py-3 rounded-xl border border-theme-accent/30 bg-theme-surface/50 shrink-0"
         >
           <span className="text-theme-accent text-lg">✓</span>
-          <div>
-            <h3 className="font-bold text-theme-accent">{title}</h3>
-            <p className="text-sm text-theme-highlight/80">Solved — colour returns.</p>
+          <div className="min-w-0">
+            <h3 className="font-bold text-theme-accent truncate-2">{title}</h3>
+            <p className="text-sm text-theme-highlight/80 truncate-2">Solved — colour returns.</p>
           </div>
         </motion.div>
-        {children}
+        <div className="min-w-0">{children}</div>
       </div>
     );
   }
 
   return (
-    <div className="flex flex-col gap-4 py-6">
+    <div className="flex flex-col gap-4 py-6 overflow-x-auto">
       {/* Title */}
-      <h2 className="text-2xl font-bold text-theme-accent tracking-tight">
+      <h2 className="text-2xl md:text-3xl font-bold text-theme-accent tracking-tight truncate-2">
         {title}
       </h2>
 
       {/* Story text */}
       {story && (
-        <p className="text-theme-highlight/90 leading-relaxed max-w-2xl">
+        <p className="text-theme-highlight/90 leading-relaxed max-w-2xl truncate-2">
           {story}
         </p>
       )}
 
-      {/* Turn guidance hinted via the puzzle's own story; shell keeps it simple */}
       {showAnswerInput ? (
-        <div className="flex flex-col gap-3">
-          <div className="relative">
+        <div className="flex flex-col gap-3 min-w-0">
+          <div className="relative min-w-0">
             <input
               type="text"
               value={answer}
@@ -143,18 +121,18 @@ export function PuzzleShell({
             <motion.div
               initial={{ opacity: 0, y: 10 }}
               animate={{ opacity: 1, y: 0 }}
-              className={`px-4 py-3 rounded-xl text-sm font-medium ${
+              className={`px-4 py-3 rounded-xl text-sm font-medium min-w-0 ${
                 feedback.type === "correct"
                   ? "bg-[#1a4a1a] border border-[#4caf50]/50 text-[#81c784]"
                   : "bg-[#4a1a1a] border border-[#f44336]/50 text-[#e57373]"
-              }`}
+              } truncate-2`}
             >
               {feedback.text}
             </motion.div>
           )}
           <button
             onClick={() => setShowAnswerInput(false)}
-            className="text-xs text-theme-accent/70 underline underline-offset-4 hover:text-theme-accent"
+            className="text-xs text-theme-accent/70 underline underline-offset-4 hover:text-theme-accent shrink-0"
           >
             Cancel
           </button>
@@ -162,7 +140,7 @@ export function PuzzleShell({
       ) : (
         <>
           {/* Hint button */}
-          <div className="flex gap-2">
+          <div className="flex gap-2 min-w-0">
             <button
               onClick={() => {
                 if (hintLevel < hints.length) {
@@ -172,7 +150,7 @@ export function PuzzleShell({
                   setShowAnswerInput(true);
                 }
               }}
-              className="flex-1 px-4 py-3 rounded-xl border border-theme-accent/50 bg-theme-surface/50 text-theme-accent font-semibold text-sm hover:bg-theme-accent hover:text-white transition-colors"
+              className="flex-1 px-4 py-3 rounded-xl border border-theme-accent/50 bg-theme-surface/50 text-theme-accent font-semibold text-sm hover:bg-theme-accent hover:text-white transition-colors shrink-0"
             >
               {hintLevel >= hints.length
                 ? "Enter answer"
@@ -180,35 +158,35 @@ export function PuzzleShell({
             </button>
           </div>
 
-          {/* Hint reveal (AnimatePresence so it mounts/unmounts cleanly) */}
+          {/* Hint reveal */}
           <AnimatePresence>
             {hintLevel > 0 && hintText && (
               <motion.div
                 initial={{ opacity: 0, height: 0 }}
                 animate={{ opacity: 1, height: "auto" }}
                 exit={{ opacity: 0, height: 0 }}
-                className="mt-3 px-4 py-3 rounded-xl border border-theme-accent/40 bg-theme-surface/30"
+                className="mt-3 px-4 py-3 rounded-xl border border-theme-accent/40 bg-theme-surface/30 min-w-0"
               >
                 <div className="flex items-center gap-2 mb-1">
-                  <span className="text-xs font-bold text-theme-accent uppercase tracking-wider">
+                  <span className="text-xs font-bold text-theme-accent uppercase tracking-wider shrink-0">
                     Hint {hintText.level}
                   </span>
-                  <span className="text-xs text-theme-accent/60">
+                  <span className="text-xs text-theme-accent/60 truncate-2">
                     {hintLevel === 1 ? "A gentle nudge" : hintLevel === 2 ? "Who should speak up" : "Nearly the answer"}
                   </span>
                 </div>
-                <p className="text-sm text-theme-highlight/90 leading-relaxed">{hintText.text}</p>
+                <p className="text-sm text-theme-highlight/90 leading-relaxed truncate-2">{hintText.text}</p>
               </motion.div>
             )}
           </AnimatePresence>
 
           {hintLevel >= hints.length && (
-            <p className="text-xs text-theme-accent/60 mt-1">
+            <p className="text-xs text-theme-accent/60 mt-1 truncate-2">
               Keep talking — you have all the pieces between you.
             </p>
           )}
 
-          <div className="mt-4">{children}</div>
+          <div className="mt-4 min-w-0 overflow-x-auto">{children}</div>
         </>
       )}
     </div>

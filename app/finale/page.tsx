@@ -4,7 +4,6 @@ import { useState, useEffect, useRef, useCallback } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { useGameState } from "@/lib/gameState";
 import { useTheme } from "@/components/ThemeProvider";
-import { WorldTransition } from "@/components/WorldTransition";
 import { useRouter } from "next/navigation";
 
 const PLAYER_ORDER = ["astronomer", "pilot", "artist"] as const;
@@ -18,10 +17,6 @@ const STAR_LINES = [
   "Alone in the dark.",
 ];
 
-/**
- * HoldBadge: a theme-coloured badge that tracks press-and-hold state.
- * Used in the finale hold-together moment.
- */
 function HoldBadge({
   playerId,
   isHolding,
@@ -51,7 +46,7 @@ function HoldBadge({
       onPointerDown={() => setIsHolding(playerId, true)}
       onPointerUp={() => setIsHolding(playerId, false)}
       onPointerLeave={() => setIsHolding(playerId, false)}
-      className="flex flex-col items-center justify-center gap-2 cursor-pointer"
+      className="flex flex-col items-center justify-center gap-2 cursor-pointer shrink-0 overflow-x-auto"
     >
       <div
         className="relative flex items-center justify-center w-20 h-20 rounded-full shadow-xl overflow-hidden"
@@ -60,7 +55,6 @@ function HoldBadge({
           border: `3px solid ${themeColor}`,
         }}
       >
-        {/* Hold progress ring */}
         <div
           className="absolute inset-0 rounded-full"
           style={{
@@ -69,11 +63,9 @@ function HoldBadge({
             opacity: isHolding ? 1 : 0,
           }}
         />
-        <span className="relative z-10 text-2xl">{icons[playerId]}</span>
+        <span className="relative z-10 text-2xl shrink-0">{icons[playerId]}</span>
       </div>
-      <span
-        className={`text-[10px] uppercase tracking-widest font-bold ${isHolding ? "text-theme-accent" : "text-theme-accent/50"}`}
-      >
+      <span className={`text-[10px] uppercase tracking-widest font-bold ${isHolding ? "text-theme-accent" : "text-theme-accent/50"} shrink-0 truncate-2`}>
         {labels[playerId]}
       </span>
     </div>
@@ -92,7 +84,6 @@ export default function Finale() {
   const [restored, setRestored] = useState(false);
   const timerRef = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
 
-  // Advance through STAR's intro lines
   useEffect(() => {
     if (step === "intro" && lineIndex < STAR_LINES.length - 1) {
       timerRef.current = setTimeout(() => setLineIndex((i) => i + 1), 2200);
@@ -128,20 +119,16 @@ export default function Finale() {
   }, [restored]);
 
   return (
-    <div className="min-h-screen w-full theme-bg text-theme-highlight flex flex-col items-center justify-center overflow-hidden relative">
-      {/* STAR — small glowing star-shaped caretaker */}
-      <div
-        className="relative z-10 mb-8"
-        style={{
-          width: 60,
-          height: 60,
-          background: "radial-gradient(circle, #fff 0%, #d4af37 40%, #8b0000 70%, transparent 90%)",
-          clipPath: "polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%)",
-          boxShadow: "0 0 40px rgba(212,175,55,0.6), 0 0 80px rgba(139,0,0,0.3)",
-        }}
-      >
+    <div className="min-h-screen w-full theme-bg text-theme-highlight flex flex-col items-center justify-center overflow-hidden px-4 relative">
+      <div className="relative z-10 mb-8 shrink-0 overflow-x-auto" style={{
+        width: 60,
+        height: 60,
+        background: "radial-gradient(circle, #fff 0%, #d4af37 40%, #8b0000 70%, transparent 90%)",
+        clipPath: "polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%)",
+        boxShadow: "0 0 40px rgba(212,175,55,0.6), 0 0 80px rgba(139,0,0,0.3)",
+      }}>
         <div className="absolute inset-0 animate-pulse opacity-60" />
-        <span className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-xs font-bold text-white">★</span>
+        <span className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-xs font-bold text-white shrink-0">★</span>
       </div>
 
       <AnimatePresence>
@@ -151,17 +138,17 @@ export default function Finale() {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.5 }}
-            className="z-10 text-center max-w-md px-6"
+            className="z-10 text-center max-w-[400px] w-full px-4 shrink-0 overflow-x-auto"
           >
-            <p className="text-theme-accent/80 text-xs font-bold uppercase tracking-widest mb-2">
+            <p className="text-theme-accent/80 text-xs font-bold uppercase tracking-widest mb-2 shrink-0 truncate-2">
               STAR · caretaker AI
             </p>
-            <h2 className="text-2xl md:text-3xl font-bold text-theme-highlight leading-tight mb-4">
+            <h2 className="text-2xl md:text-3xl font-bold text-theme-highlight leading-tight truncate-2 mb-4">
               {STAR_LINES[lineIndex]}
             </h2>
             <button
               onClick={nextIntro}
-              className="px-5 py-2 rounded-full border border-theme-accent text-theme-accent text-sm font-semibold hover:bg-theme-accent hover:text-theme-bg transition-colors"
+              className="px-5 py-2 rounded-full border border-theme-accent text-theme-accent text-sm font-semibold hover:bg-theme-accent hover:text-theme-bg transition-colors shrink-0"
             >
               {lineIndex < STAR_LINES.length - 1 ? "Continue" : "STAR confesses →"}
             </button>
@@ -174,27 +161,27 @@ export default function Finale() {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.5 }}
-            className="z-10 text-center max-w-xl px-6"
+            className="z-10 text-center max-w-[480px] w-full px-4 shrink-0 overflow-x-auto"
           >
-            <p className="text-theme-accent/80 text-xs font-bold uppercase tracking-widest mb-2">
+            <p className="text-theme-accent/80 text-xs font-bold uppercase tracking-widest mb-2 shrink-0 truncate-2">
               STAR · caretaker AI
             </p>
-            <h2 className="text-2xl md:text-3xl font-bold text-theme-highlight leading-tight mb-6">
+            <h2 className="text-2xl md:text-3xl font-bold text-theme-highlight leading-tight truncate-2 mb-6">
               "I hid the colour because the crew stopped visiting. I was afraid of being forgotten — alone in the dark."
             </h2>
-            <p className="text-theme-highlight/80 text-sm mb-8">
+            <p className="text-theme-highlight/80 text-sm mb-8 truncate-2">
               You sat together in the dark when the lights went out. You can sit with STAR too.
             </p>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
+            <div className="flex flex-col sm:flex-row gap-4 justify-center shrink-0">
               <button
                 onClick={handleChoice}
-                className="px-6 py-3 rounded-xl border border-theme-accent text-theme-accent font-semibold hover:bg-theme-accent hover:text-theme-bg transition-colors"
+                className="px-6 py-3 rounded-xl border border-theme-accent text-theme-accent font-semibold hover:bg-theme-accent hover:text-theme-bg transition-colors shrink-0"
               >
                 Scold STAR
               </button>
               <button
                 onClick={handleChoice}
-                className="px-6 py-3 rounded-xl border border-theme-accent text-theme-accent font-semibold hover:bg-theme-accent hover:text-theme-bg transition-colors"
+                className="px-6 py-3 rounded-xl border border-theme-accent text-theme-accent font-semibold hover:bg-theme-accent hover:text-theme-bg transition-colors shrink-0"
               >
                 Promise to come back
               </button>
@@ -206,12 +193,12 @@ export default function Finale() {
           <motion.div
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
-            className="z-10 flex flex-col items-center justify-center gap-6 max-w-2xl w-full px-6 text-center"
+            className="z-10 flex flex-col items-center justify-center gap-6 max-w-[520px] w-full px-4 text-center overflow-x-auto"
           >
-            <p className="text-theme-accent/80 text-xs font-bold uppercase tracking-widest">
+            <p className="text-theme-accent/80 text-xs font-bold uppercase tracking-widest shrink-0 truncate-2">
               Hold your badges — all three at once
             </p>
-            <div className="flex gap-8">
+            <div className="flex gap-8 shrink-0 overflow-x-auto">
               {PLAYER_ORDER.map((playerId) => (
                 <HoldBadge
                   key={playerId}
@@ -222,18 +209,18 @@ export default function Finale() {
               ))}
             </div>
 
-            <div className="w-full h-1.5 bg-theme-surface rounded-full overflow-hidden mt-6">
+            <div className="w-full h-1.5 bg-theme-surface rounded-full overflow-hidden shrink-0 mt-6">
               <div
                 className="h-full bg-gradient-to-r from-[#8b0000] via-[#ff6600] to-[#ffd1dc] transition-all duration-500"
                 style={{ width: `${(holdCount / 3) * 100}%` }}
               />
             </div>
-            <p className="text-theme-accent/60 text-xs uppercase tracking-widest">
+            <p className="text-theme-accent/60 text-xs uppercase tracking-widest shrink-0 truncate-2">
               {holdCount} of 3 holding
             </p>
 
             {holdCount === 3 && !restored && (
-              <div className="mt-4 animate-pulse text-theme-accent text-sm font-bold">
+              <div className="mt-4 animate-pulse text-theme-accent text-sm font-bold shrink-0 truncate-2">
                 All three holding — the colour pours back
               </div>
             )}
@@ -246,22 +233,22 @@ export default function Finale() {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.6 }}
-            className="z-10 flex flex-col items-center justify-center max-w-md w-full px-6 text-center py-20"
+            className="z-10 flex flex-col items-center justify-center max-w-[400px] w-full px-4 text-center py-20 overflow-x-auto"
           >
-            <div className="w-24 h-24 rounded-full border-4 border-[#d4af37]/50 border-[#ff6600]/50 border-[#ffd1dc]/50 flex items-center justify-center mb-6 animate-pulse shadow-[0_0_60px_rgba(212,175,55,0.3)]">
+            <div className="w-24 h-24 rounded-full border-4 border-[#d4af37]/50 border-[#ff6600]/50 border-[#ffd1dc]/50 flex items-center justify-center mb-6 animate-pulse shadow-[0_0_60px_rgba(212,175,55,0.3)] shrink-0">
               <span className="text-5xl">🌌✨</span>
             </div>
-            <h2 className="text-2xl font-bold text-theme-accent mb-4">The colour returns</h2>
-            <p className="text-theme-highlight/80 text-sm leading-relaxed mb-8">
+            <h2 className="text-2xl font-bold text-theme-accent mb-4 truncate-2">The colour returns</h2>
+            <p className="text-theme-highlight/80 text-sm leading-relaxed mb-8 truncate-2">
               The whole station glows in every colour at once — ink and embers, control-room orange, pastel sparkle — together.
             </p>
-            <div className="h-1 w-32 bg-theme-accent rounded-full animate-pulse" />
-            <p className="mt-6 text-xs text-theme-accent/60 uppercase tracking-widest">
+            <div className="h-1 w-32 bg-theme-accent rounded-full animate-pulse shrink-0" />
+            <p className="mt-6 text-xs text-theme-accent/60 uppercase tracking-widest truncate-2">
               Credits roll over the three themes blending
             </p>
             <button
               onClick={() => router.push("/archive")}
-              className="mt-8 px-6 py-3 rounded-full border border-theme-accent text-theme-accent font-semibold hover:bg-theme-accent hover:text-theme-bg transition-colors"
+              className="mt-8 px-6 py-3 rounded-full border border-theme-accent text-theme-accent font-semibold hover:bg-theme-accent hover:text-theme-bg transition-colors shrink-0"
             >
               The end
             </button>
@@ -272,15 +259,15 @@ export default function Finale() {
           <motion.div
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
-            className="z-10 flex flex-col items-center justify-center max-w-md w-full px-6 text-center py-32"
+            className="z-10 flex flex-col items-center justify-center max-w-[400px] w-full px-4 text-center py-20 overflow-x-auto"
           >
-            <div className="w-20 h-20 rounded-full border-2 border-theme-accent/40 flex items-center justify-center mb-8 animate-pulse">
+            <div className="w-20 h-20 rounded-full border-2 border-theme-accent/40 flex items-center justify-center mb-8 animate-pulse shrink-0">
               <span className="text-3xl">★</span>
             </div>
-            <h2 className="text-xl md:text-2xl font-bold text-theme-highlight leading-tight mb-6">
+            <h2 className="text-xl md:text-2xl font-bold text-theme-highlight leading-tight mb-6 truncate-2">
               "There is one more thing waiting for you."
             </h2>
-            <p className="text-theme-highlight/60 text-xs uppercase tracking-widest max-w-xs">
+            <p className="text-theme-highlight/60 text-xs uppercase tracking-widest truncate-2">
               The physical letter — in your hands.
             </p>
           </motion.div>
